@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Saksham Kapoor | Backend, Systems &amp; Distributed Systems Engineer</title>
-<meta name="description" content="Saksham Kapoor — backend and systems engineer. Built StratumOS, an x86 OS kernel; KestrelCache, a Raft-replicated key-value database; and RustRedis, a Redis-compatible Rust server with a reproducible 29,520-run observability study. BCA graduate expected July 2027; available full-time from June 2027.">
-<meta property="og:title" content="Saksham Kapoor | Backend, Systems & Distributed Systems Engineer">
-<meta property="og:description" content="Operating systems, database internals, distributed systems and reproducible performance research. Available full-time from June 2027.">
+<title>Saksham Kapoor | Software Engineering Intern — Backend &amp; Distributed Systems</title>
+<meta name="description" content="Saksham Kapoor — Software Engineering Intern specializing in backend and distributed systems. Built production NestJS/PostgreSQL APIs and offline-first Flutter apps at Wadhwa Consultancy, plus RustRedis (Zenodo 29,520-run observability study), KestrelCache (Raft-replicated KV store), and StratumOS (x86 OS kernel). Graduating July 2027; open to 2027 SWE internships.">
+<meta property="og:title" content="Saksham Kapoor | Software Engineering Intern — Backend & Distributed Systems">
+<meta property="og:description" content="Backend engineering, distributed systems, database internals, and empirical performance research. Graduating July 2027; open to 2027 SWE internships.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316140F'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-style='italic' text-anchor='middle' fill='%23F8F6F1'%3ESK%3C/text%3E%3C/svg%3E">
 
@@ -28,8 +28,8 @@ try{
   --bg:#F8F6F1; --surface:#FFFFFF; --ink:#16140F; --muted:#6E695E; --faint:#9A9488;
   --line:#E6E1D6; --accent:#C9441C; --accent-soft:rgba(201,68,28,.08);
   --shadow:0 1px 2px rgba(22,20,15,.04),0 12px 40px -16px rgba(22,20,15,.12);
-  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
-  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --serif:'Instrument Serif',Georgia,'Times New Roman','Apple SD Gothic Neo','Malgun Gothic','PingFang SC','Microsoft YaHei',serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','PingFang SC','Microsoft YaHei',sans-serif;
   --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
   --ease:cubic-bezier(.22,.8,.24,1);
 }
@@ -58,6 +58,12 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:7
 .nav-links a{font-size:.88rem;color:var(--muted);padding:.5rem .85rem;border-radius:99px;transition:color .3s,background .3s}
 .nav-links a:hover{color:var(--ink)}
 .nav-links a.active{color:var(--ink);background:var(--accent-soft)}
+.lang-switch{display:inline-flex;align-items:center;gap:.18rem;font-family:var(--mono);font-size:.74rem;color:var(--faint);padding:0 .35rem;margin:0 .15rem;user-select:none;white-space:nowrap}
+.lang-switch .lang-btn{background:transparent;border:0;padding:.25rem .22rem;font-family:inherit;font-size:inherit;letter-spacing:.04em;color:var(--muted);cursor:pointer;transition:color .25s}
+.lang-switch .lang-btn:hover{color:var(--ink)}
+.lang-switch .lang-btn.active{color:var(--accent);font-weight:500}
+.lang-switch .lang-sep{color:var(--line);pointer-events:none}
+.lang-switch .lang-b{color:var(--faint);pointer-events:none}
 .icon-btn{width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:1rem;transition:border-color .3s,transform .3s var(--ease)}
 .icon-btn:hover{border-color:var(--ink);transform:rotate(18deg)}
 .menu-btn{display:none}
@@ -178,6 +184,7 @@ h2 em{font-style:italic;color:var(--accent)}
 .xi ul{list-style:none;display:grid;gap:.5rem}
 .xi li{color:var(--muted);font-size:.96rem;padding-left:1.2rem;position:relative}
 .xi li::before{content:'';position:absolute;left:0;top:.75em;width:6px;height:1px;background:var(--accent)}
+.xi li strong{color:var(--ink);font-weight:500}
 .edu{display:grid;grid-template-columns:1fr 1fr;gap:3rem;margin-top:3rem}
 .edu h4{font-family:var(--mono);font-weight:400;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.8rem}
 .edu p{color:var(--muted);font-size:.95rem}
@@ -258,14 +265,17 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
     <a href="#top" class="logo">Saksham <i>Kapoor</i></a>
     <div class="nav-right">
       <ul class="nav-links" id="navLinks">
-        <li><a href="#about">About</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about" data-i18n="nav_about">About</a></li>
+        <li><a href="#work" data-i18n="nav_work">Work</a></li>
+        <li><a href="#research" data-i18n="nav_research">Research</a></li>
+        <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+        <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
       </ul>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <span class="lang-b">[</span><button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button><span class="lang-sep">|</span><button type="button" class="lang-btn" data-lang="kr" aria-pressed="false">KR</button><span class="lang-sep">|</span><button type="button" class="lang-btn" data-lang="cn" aria-pressed="false">CN</button><span class="lang-b">]</span>
+      </div>
       <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme">◐</button>
-      <a href="#contact" class="pill">Get in touch</a>
+      <a href="#contact" class="pill" data-i18n="nav_contact">Get in touch</a>
       <button class="icon-btn menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">☰</button>
     </div>
   </div>
@@ -276,8 +286,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
   <div class="wrap">
     <div class="hero-grid">
       <div>
-        <div class="status reveal"><span class="dot"></span>Available full-time from June 2027</div>
-        <h1 aria-label="I build the software that runs beneath the app.">
+        <div class="status reveal"><span class="dot"></span><span data-i18n="hero_status">Open to 2027 SWE Internships · Graduating July 2027</span></div>
+        <h1 id="heroTitle" aria-label="I build the software that runs beneath the app.">
           <span class="w" style="--i:0" aria-hidden="true"><span>I</span></span>
           <span class="w" style="--i:1" aria-hidden="true"><span>build</span></span>
           <span class="w" style="--i:2" aria-hidden="true"><span>the</span></span>
@@ -288,57 +298,57 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
           <span class="w" style="--i:7" aria-hidden="true"><span>the</span></span>
           <span class="w" style="--i:8" aria-hidden="true"><span>app.</span></span>
         </h1>
-        <p class="sub reveal" style="--d:.5s">I'm Saksham, a backend and systems engineer. I've built StratumOS, a 50,000-line x86 kernel; KestrelCache, a persistent Raft-replicated database; and RustRedis, a Redis-compatible Rust server used for a 29,520-run observability study submitted to <em style="font-style:italic">Software: Practice and Experience</em>. I also contribute to client products across Flutter, NestJS and PostgreSQL as a Software Developer Intern.</p>
+        <p class="sub reveal" style="--d:.5s" data-i18n-html="hero_sub">I'm Saksham, a backend and distributed systems engineering intern graduating in July 2027. At Wadhwa Consultancy, I build production NestJS/PostgreSQL APIs and offline-first Flutter apps serving 5,000+ users. Outside work, I've built RustRedis (backed by a 29,520-run Zenodo observability study), KestrelCache (a persistent Raft-replicated database), and StratumOS (an x86 OS kernel).</p>
         <div class="cta-row reveal" style="--d:.65s">
-          <a href="#work" class="btn btn-dark">View my work <span class="arr">→</span></a>
-          <a href="https://drive.google.com/file/d/1zrezfaRy4JHu9dv6utTG8oxc7ShOcYR0/view?usp=sharing" class="tlink" target="_blank" rel="noopener">View résumé</a>
+          <a href="#work" class="btn btn-dark"><span data-i18n="hero_cta_work">View my work</span> <span class="arr">→</span></a>
+          <a href="https://drive.google.com/file/d/1zrezfaRy4JHu9dv6utTG8oxc7ShOcYR0/view?usp=sharing" class="tlink" target="_blank" rel="noopener" data-i18n="hero_cta_resume">View résumé</a>
           <a href="https://github.com/Saksham932007" class="tlink" target="_blank" rel="noopener">GitHub ↗</a>
         </div>
       </div>
 
       <div class="reveal" style="--d:.5s">
         <div class="stack" aria-label="A software stack from application down to hardware">
-          <div class="stack-h"><span>The stack</span><span>top → bottom</span></div>
-          <div class="layer" style="--i:0">Application<em>where most start</em></div>
-          <div class="layer" style="--i:1">Services &amp; APIs<em>NestJS · PostgreSQL</em></div>
-          <div class="layer" style="--i:2">Runtime<em>Tokio · .NET 9</em></div>
-          <div class="layer" style="--i:3">Kernel<em>StratumOS</em></div>
-          <div class="layer" style="--i:4">Hardware<em>drivers · SMP</em></div>
-          <div class="stack-f">understand the layer below</div>
+          <div class="stack-h"><span data-i18n="stack_title">The stack</span><span data-i18n="stack_dir">top → bottom</span></div>
+          <div class="layer" style="--i:0"><span data-i18n="stack_l0">Application</span><em data-i18n="stack_e0">where most start</em></div>
+          <div class="layer" style="--i:1"><span data-i18n="stack_l1">Services &amp; APIs</span><em data-i18n="stack_e1">NestJS · PostgreSQL</em></div>
+          <div class="layer" style="--i:2"><span data-i18n="stack_l2">Runtime</span><em data-i18n="stack_e2">Tokio · .NET 9</em></div>
+          <div class="layer" style="--i:3"><span data-i18n="stack_l3">Kernel</span><em data-i18n="stack_e3">StratumOS</em></div>
+          <div class="layer" style="--i:4"><span data-i18n="stack_l4">Hardware</span><em data-i18n="stack_e4">drivers · SMP</em></div>
+          <div class="stack-f" data-i18n="stack_foot">understand the layer below</div>
         </div>
       </div>
     </div>
 
     <div class="stats reveal" style="--d:.2s">
-      <div class="stat"><b data-count="1243" data-sep="1">0</b><span>Kernel assertions automated in CI</span></div>
-      <div class="stat"><b data-count="308">0</b><span>Database tests, CI on 3 OSes</span></div>
-      <div class="stat"><b data-count="29520" data-sep="1">0</b><span>Benchmark runs on Azure</span></div>
-      <div class="stat"><b data-count="50" data-suffix="K">0</b><span>Lines of C and x86 assembly</span></div>
+      <div class="stat"><b data-count="5000" data-sep="1" data-suffix="+">0</b><span data-i18n="stat_1">Active users across 3 production apps</span></div>
+      <div class="stat"><b data-count="29520" data-sep="1">0</b><span data-i18n="stat_2">Benchmark runs across 14 Azure VMs</span></div>
+      <div class="stat"><b data-count="308">0</b><span data-i18n="stat_3">Database tests, CI on 3 OSes</span></div>
+      <div class="stat"><b data-count="1243" data-sep="1">0</b><span data-i18n="stat_4">Kernel assertions automated in CI</span></div>
     </div>
   </div>
 </section>
 
 <div class="marquee" aria-hidden="true">
   <div class="track">
-    <span>C</span><span>Rust</span><span>C#</span><span>Python</span><span>TypeScript</span><span>Operating systems</span><span>Raft</span><span>TCP/IP</span><span>NestJS</span><span>PostgreSQL</span><span>Benchmarking</span><span>Fuzzing</span><span>Testing &amp; CI</span>
-    <span>C</span><span>Rust</span><span>C#</span><span>Python</span><span>TypeScript</span><span>Operating systems</span><span>Raft</span><span>TCP/IP</span><span>NestJS</span><span>PostgreSQL</span><span>Benchmarking</span><span>Fuzzing</span><span>Testing &amp; CI</span>
+    <span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>Rust</span><span>Tokio</span><span>C#</span><span>C</span><span>Raft</span><span>LSM-Tree</span><span>SQLite</span><span>Docker</span><span>Azure</span><span>Flutter</span><span>Benchmarking</span><span>Fuzzing</span>
+    <span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span><span>Prisma</span><span>Rust</span><span>Tokio</span><span>C#</span><span>C</span><span>Raft</span><span>LSM-Tree</span><span>SQLite</span><span>Docker</span><span>Azure</span><span>Flutter</span><span>Benchmarking</span><span>Fuzzing</span>
   </div>
 </div>
 
 <section id="about">
   <div class="wrap about">
     <div>
-      <span class="label reveal">About</span>
-      <p class="big reveal" style="--d:.05s">I started writing code at 12, driven less by building apps than by wanting to understand what happens <em>beneath</em> them.</p>
-      <p class="reveal" style="--d:.1s">That curiosity has taken me steadily down the stack, and back up with more rigor each time: <strong>operating systems</strong> first, then <strong>data systems</strong>, then <strong>research</strong> that turns measurement into evidence.</p>
-      <p class="reveal" style="--d:.15s">Since <strong>July 2026</strong>, I've been working as a <strong>Software Developer Intern</strong> at <strong>Wadhwa Consultancy</strong>, collaborating with an engineering team to develop and maintain three cross-platform mobile applications for Android and iOS. My work spans Flutter development, frontend and backend features, REST APIs, database integrations and connected-device integrations.</p>
-      <p class="reveal" style="--d:.2s">I have mentored open-source contributors through GirlScript Summer of Code and student teams through E-Cell, IIT Bombay. I compete in programming contests: CodeChef 4-star, Division 2, rating 1901; LeetCode contest rating 1570 with 158 problems solved.</p>
+      <span class="label reveal" data-i18n="about_label">About</span>
+      <p class="big reveal" style="--d:.05s" data-i18n-html="about_big">I started writing code at 12, driven less by building apps than by wanting to understand what happens <em>beneath</em> them.</p>
+      <p class="reveal" style="--d:.1s" data-i18n-html="about_p1">That curiosity has taken me steadily down the stack, and back up with more rigor each time: <strong>backend architecture</strong> and <strong>distributed storage</strong>, <strong>operating systems</strong>, and <strong>empirical research</strong> that turns measurement into evidence.</p>
+      <p class="reveal" style="--d:.15s" data-i18n-html="about_p2">Since <strong>July 2026</strong>, I've been working as a <strong>Software Developer Intern</strong> at <strong>Wadhwa Consultancy</strong>, shipping 22+ NestJS/PostgreSQL REST endpoints, eliminating N+1 bottlenecks, enforcing concurrency safety with pessimistic row locking, and architecting offline-first SQLite caching and native Kotlin/Swift bridges across three production Flutter apps serving 5,000+ users.</p>
+      <p class="reveal" style="--d:.2s" data-i18n-html="about_p3">I mentor open-source contributors through GirlScript Summer of Code and lead technical events with GeekRoom. In competitive programming, I am a <strong>CodeChef 4-Star</strong> (Div 2, max rating <strong>1971</strong>, Global Rank 1310, Country Rank 1084) with <strong>404 problems solved</strong> on LeetCode.</p>
     </div>
     <div class="facts reveal" style="--d:.15s">
-      <div class="fact"><span class="k">Looking for</span><span class="v">Full-time software engineer<small>Backend, systems or infrastructure</small></span></div>
-      <div class="fact"><span class="k">Experience</span><span class="v">Software Developer Intern<small>Wadhwa Consultancy · Jul 2026–Present</small></span></div>
-      <div class="fact"><span class="k">Education</span><span class="v">BCA (AI/ML), CCSU<small>CGPA 8.1/10 · available full-time from June 2027</small></span></div>
-      <div class="fact"><span class="k">Based in</span><span class="v">Delhi, India<small>Open to NCR, Bengaluru, Hyderabad, Pune or remote</small></span></div>
+      <div class="fact"><span class="k" data-i18n="fact_k1">Looking for</span><span class="v" data-i18n-html="fact_v1">2027 SWE Internships<small>Backend, distributed systems &amp; infrastructure</small></span></div>
+      <div class="fact"><span class="k" data-i18n="fact_k2">Experience</span><span class="v" data-i18n-html="fact_v2">Software Developer Intern<small>Wadhwa Consultancy · Jul 2026–Present</small></span></div>
+      <div class="fact"><span class="k" data-i18n="fact_k3">Education</span><span class="v" data-i18n-html="fact_v3">BCA (AI &amp; ML), CCSU<small>CGPA 8.2/10 · Expected July 2027</small></span></div>
+      <div class="fact"><span class="k" data-i18n="fact_k4">Based in</span><span class="v" data-i18n-html="fact_v4">Delhi, India<small>Open to NCR, Bengaluru, Hyderabad, Pune or remote</small></span></div>
     </div>
   </div>
 </section>
@@ -346,26 +356,29 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <section id="work">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label reveal">Selected work</span>
-      <h2 class="reveal" style="--d:.05s">Systems built from <em>first principles.</em></h2>
-      <p class="lead reveal" style="--d:.1s">Three projects, each tested and measured. Every number comes from the repository.</p>
+      <span class="label reveal" data-i18n="work_label">Selected work</span>
+      <h2 class="reveal" style="--d:.05s" data-i18n-html="work_title">Systems built from <em>first principles.</em></h2>
+      <p class="lead reveal" style="--d:.1s" data-i18n="work_lead">Three flagship systems projects, each tested and measured. Every number comes directly from the repository.</p>
     </div>
 
     <div class="rows">
       <article class="row reveal">
         <div class="num">01</div>
         <div>
-          <h3>StratumOS</h3>
-          <span class="kind">Operating system · C11, x86 assembly, 50K lines</span>
-          <p>An x86 operating-system kernel and bootloader written from scratch in C11 and assembly. It moves from BIOS real mode to preemptively scheduled ring-3 processes, with per-process address spaces, copy-on-write fork, exec from FAT16 through a VFS, four-CPU SMP, and an e1000 network stack supporting ARP, IPv4, ICMP, UDP, TCP, DHCP, DNS and HTTP. A single ELF boots through both the custom MBR bootloader and GRUB/Multiboot2. Hardware-enforced NX/W^X, SMEP, SMAP and guard pages harden the kernel/user boundary. A portable subset also boots on RISC-V 64.</p>
-          <div class="tags"><span class="tag">C</span><span class="tag">x86 asm</span><span class="tag">QEMU</span><span class="tag">libFuzzer</span><span class="tag">RISC-V</span></div>
-          <a class="gh" href="https://github.com/Saksham932007/StratumOS" target="_blank" rel="noopener">View on GitHub <span class="arr">↗</span></a>
+          <h3>RustRedis</h3>
+          <span class="kind" data-i18n="p1_kind">Async Redis-compatible server &amp; empirical study · Rust / Tokio</span>
+          <p data-i18n="p1_desc">A ~3,500-line asynchronous Redis-compatible server in Rust (Tokio) supporting RESP2 framing, pluggable mutex/sharded keyspace stores, Append-Only File (AOF) crash recovery, Pub/Sub, and eight interchangeable telemetry collectors. Built as the research artifact for an empirical Zenodo study measuring high-cardinality observability overhead versus lock contention across 14 Azure VMs, with the RESP parser hardened against 29.3M+ fuzzing executions.</p>
+          <div class="tags"><span class="tag">Rust</span><span class="tag">Tokio</span><span class="tag">Azure</span><span class="tag">AWS SDK</span><span class="tag">libFuzzer</span></div>
+          <div class="cta-row" style="gap:1.4rem">
+            <a class="gh" href="https://github.com/Saksham932007/RustRedis" target="_blank" rel="noopener"><span data-i18n="view_github">View on GitHub</span> <span class="arr">↗</span></a>
+            <a class="gh" href="https://zenodo.org/records/23295261" target="_blank" rel="noopener"><span data-i18n="view_zenodo">Zenodo DOI</span> <span class="arr">↗</span></a>
+          </div>
         </div>
         <div class="mets">
-          <div class="met"><b data-count="50" data-suffix="K">0</b><span>Lines of C and x86 assembly</span></div>
-          <div class="met"><b data-count="1243" data-sep="1">0</b><span>Assertions across 92 host tests, 24 in-kernel suites, 15 QEMU scenarios</span></div>
-          <div class="met"><b data-count="40000" data-sep="1">0</b><span>Malformed syscalls issued from ring 3</span></div>
-          <div class="met"><b data-count="63" data-suffix="%">0</b><span>Non-architecture kernel code compiling for RISC-V unmodified</span></div>
+          <div class="met"><b data-count="29520" data-sep="1">0</b><span data-i18n="p1_m1">Randomized benchmark trials</span></div>
+          <div class="met"><b data-count="14">0</b><span data-i18n="p1_m2">Dedicated Azure VMs</span></div>
+          <div class="met"><b data-count="29.3" data-dec="1" data-suffix="M+">0</b><span data-i18n="p1_m3">Parser fuzzing executions</span></div>
+          <div class="met"><b data-count="1.66" data-dec="2" data-suffix="×">0</b><span data-i18n="p1_m4">Cardinality cost vs lock saving</span></div>
         </div>
       </article>
 
@@ -373,33 +386,33 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
         <div class="num">02</div>
         <div>
           <h3>KestrelCache</h3>
-          <span class="kind">Persistent key-value database · C# / .NET 9</span>
-          <p>A persistent key-value database in C#/.NET 9 with two interchangeable storage engines: a Bitcask-style append-only log and an LSM tree with WAL, memtables, levelled SSTables, Bloom filters and block cache. A Redis-compatible RESP server works with unmodified redis-cli and redis-benchmark. The replicated engine implements Raft leader election, log replication, snapshots and joint-consensus membership changes; nodes can join as learners before promotion.</p>
-          <div class="tags"><span class="tag">C#</span><span class="tag">LSM tree</span><span class="tag">Raft</span><span class="tag">Bloom filters</span></div>
-          <a class="gh" href="https://github.com/Saksham932007/KestrelCache" target="_blank" rel="noopener">View on GitHub <span class="arr">↗</span></a>
+          <span class="kind" data-i18n="p2_kind">Persistent, Raft-replicated key-value store · C# / .NET 9</span>
+          <p data-i18n="p2_desc">A Redis-RESP-compatible distributed key-value database in C#/.NET 9 with two interchangeable storage engines: a Bitcask append-only log and an LSM-tree featuring Write-Ahead Logging (WAL), memtables, levelled SSTables, Bloom filters, and MVCC snapshots. The replicated engine implements Raft leader election, log replication, snapshotting, and joint-consensus membership changes with group-commit write batching, validated under simulated network partitions with up to 40% packet loss.</p>
+          <div class="tags"><span class="tag">C#</span><span class="tag">.NET 9</span><span class="tag">LSM-Tree</span><span class="tag">Bitcask</span><span class="tag">Raft</span></div>
+          <a class="gh" href="https://github.com/Saksham932007/KestrelCache" target="_blank" rel="noopener"><span data-i18n="view_github">View on GitHub</span> <span class="arr">↗</span></a>
         </div>
         <div class="mets">
-          <div class="met"><b data-count="308">0</b><span>Tests, CI on Linux, macOS and Windows</span></div>
-          <div class="met"><b data-count="662" data-suffix="K">0</b><span>GET operations per second</span></div>
-          <div class="met"><b data-count="392" data-suffix="×">0</b><span>Durable per-key writes, from batched fsyncs</span></div>
-          <div class="met"><b data-count="0.78" data-dec="2" data-suffix="%">0</b><span>Bloom-filter false-positive rate, down from 14%</span></div>
+          <div class="met"><b data-count="308">0</b><span data-i18n="p2_m1">Automated tests, CI on 3 OSes</span></div>
+          <div class="met"><b data-count="662" data-suffix="K">0</b><span data-i18n="p2_m2">GET operations per second</span></div>
+          <div class="met"><b data-count="392" data-suffix="×">0</b><span data-i18n="p2_m3">Batched write throughput via group commit</span></div>
+          <div class="met"><b data-count="40" data-suffix="%">0</b><span data-i18n="p2_m4">Packet-loss partition validation</span></div>
         </div>
       </article>
 
       <article class="row reveal">
         <div class="num">03</div>
         <div>
-          <h3>RustRedis</h3>
-          <span class="kind">Redis-compatible server &amp; benchmark study · Rust / Tokio</span>
-          <p>A Redis-compatible in-memory key-value server in Rust (~3,500 lines) using Tokio, RESP2 framing, pluggable mutex/DashMap storage, AOF persistence, Pub/Sub and eight interchangeable per-command telemetry collectors. It is the research artifact for an empirical study isolating the costs of metric cardinality, synchronization, aggregation locality and histogram payload. The README distinguishes six collectors in the main experiment from two added for follow-up axis separation.</p>
-          <div class="tags"><span class="tag">Rust</span><span class="tag">Tokio</span><span class="tag">Azure</span><span class="tag">Statistics</span></div>
-          <a class="gh" href="https://github.com/Saksham932007/RustRedis" target="_blank" rel="noopener">View on GitHub <span class="arr">↗</span></a>
+          <h3>StratumOS</h3>
+          <span class="kind" data-i18n="p3_kind">x86 operating system kernel &amp; bootloader · C11, x86 assembly, RISC-V 64</span>
+          <p data-i18n="p3_desc">An x86 operating-system kernel and bootloader written from scratch in C11 and assembly. It transitions from BIOS real mode to preemptively scheduled ring-3 processes with PAE paging, isolated address spaces, copy-on-write fork/exec, FAT16/VFS, four-CPU SMP, and an e1000 TCP/IP network stack. Hardware-enforced NX/W^X, SMEP, SMAP, and guard pages harden the kernel/user boundary, with shared subsystems ported to RISC-V 64.</p>
+          <div class="tags"><span class="tag">C11</span><span class="tag">x86 asm</span><span class="tag">QEMU</span><span class="tag">libFuzzer</span><span class="tag">RISC-V 64</span></div>
+          <a class="gh" href="https://github.com/Saksham932007/StratumOS" target="_blank" rel="noopener"><span data-i18n="view_github">View on GitHub</span> <span class="arr">↗</span></a>
         </div>
         <div class="mets">
-          <div class="met"><b data-count="29520" data-sep="1">0</b><span>Benchmark runs</span></div>
-          <div class="met"><b data-count="14">0</b><span>Azure VMs</span></div>
-          <div class="met"><b data-count="8">0</b><span>Metrics collectors</span></div>
-          <div class="met"><b data-count="1.66" data-dec="2" data-suffix="×">0</b><span>Cardinality cost vs lock saving</span></div>
+          <div class="met"><b data-count="50" data-suffix="K">0</b><span data-i18n="p3_m1">Lines of C and x86 assembly</span></div>
+          <div class="met"><b data-count="1243" data-sep="1">0</b><span data-i18n="p3_m2">Assertions across host, kernel &amp; QEMU CI</span></div>
+          <div class="met"><b data-count="40000" data-sep="1">0</b><span data-i18n="p3_m3">Malformed syscall fuzz runs from ring 3</span></div>
+          <div class="met"><b data-count="63" data-suffix="%">0</b><span data-i18n="p3_m4">Architecture-independent RISC-V code reuse</span></div>
         </div>
       </article>
     </div>
@@ -409,32 +422,32 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <section id="research">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label reveal">Research</span>
-      <h2 class="reveal" style="--d:.05s">What does observability <em>really</em> cost?</h2>
+      <span class="label reveal" data-i18n="res_label">Research</span>
+      <h2 class="reveal" style="--d:.05s" data-i18n-html="res_title">What does observability <em>really</em> cost?</h2>
     </div>
 
     <div class="paper reveal">
       <div>
-        <div class="badge">Zenodo preprint · manuscript submitted Oct 2026 · not yet peer-reviewed</div>
+        <div class="badge" data-i18n="res_badge">Published on Zenodo · DOI: 10.5281/zenodo.23295261</div>
         <h3>Cardinality Before Contention</h3>
-        <p>An empirical study of per-command observability overhead on a concurrent Rust/Tokio key-value server. The study comprises 29,520 benchmark runs across 14 dedicated Azure VMs, three workloads and concurrency levels from 100 to 3,000 clients. Randomized Multiple Interleaved Trials and run-clustered confidence intervals account for cloud-run variability.</p>
-        <p>In the main comparison, a high-cardinality metric label costs <strong>0.87 percentage points</strong> of throughput, while replacing a global mutex with a 64-way sharded map saves <strong>0.52 percentage points</strong>. The paper also reports that the cardinality effect is statistically indistinguishable from zero below roughly 1,000 entries. Tables and figures are reproducible from the repository and archived artifact. This is a <strong>preprint</strong>; the manuscript is submitted and has not been peer-reviewed.</p>
+        <p data-i18n="res_p1">An empirical systems study of per-command observability overhead on a concurrent Rust/Tokio key-value server. The experiment comprises 29,520 randomized benchmark trials across 14 dedicated Azure VMs, three workload patterns, and concurrency levels from 100 to 3,000 clients, using Randomized Multiple Interleaved Trials and run-clustered confidence intervals to isolate cloud noise.</p>
+        <p data-i18n-html="res_p2">In the main comparison, a high-cardinality metric label costs <strong>0.87 percentage points</strong> of throughput, while replacing a global mutex with a 64-way sharded map saves <strong>0.52 percentage points</strong>. Every table, figure, and statistical test is reproducible from the archived Zenodo artifact and GitHub repository.</p>
         <div class="cta-row" style="margin-top:1.8rem">
-          <a class="btn btn-dark" href="https://doi.org/10.5281/zenodo.23295261" target="_blank" rel="noopener">Read the preprint <span class="arr">↗</span></a>
-          <a class="tlink" href="https://github.com/Saksham932007/RustRedis" target="_blank" rel="noopener">View the code ↗</a>
+          <a class="btn btn-dark" href="https://zenodo.org/records/23295261" target="_blank" rel="noopener"><span data-i18n="res_cta_read">Read on Zenodo</span> <span class="arr">↗</span></a>
+          <a class="tlink" href="https://github.com/Saksham932007/RustRedis" target="_blank" rel="noopener" data-i18n="res_cta_code">View the code ↗</a>
         </div>
       </div>
       <div class="chart">
-        <h4>Throughput effect · percentage points</h4>
+        <h4 data-i18n="chart_title">Throughput effect · percentage points</h4>
         <div class="br">
-          <div class="bl"><span>High-cardinality metric label (cost)</span><b>0.87 pp</b></div>
+          <div class="bl"><span data-i18n="chart_l1">High-cardinality metric label (cost)</span><b>0.87 pp</b></div>
           <div class="bar a"><span style="--w:87%"></span></div>
         </div>
         <div class="br">
-          <div class="bl"><span>Global mutex → 64-way sharded map (saved)</span><b>0.52 pp</b></div>
+          <div class="bl"><span data-i18n="chart_l2">Global mutex → 64-way sharded map (saved)</span><b>0.52 pp</b></div>
           <div class="bar b"><span style="--w:52%"></span></div>
         </div>
-        <p class="note">The label cost <b>1.66×</b> more than the sharding saved.</p>
+        <p class="note" data-i18n-html="chart_note">The label cost <b>1.66×</b> more than the sharding saved.</p>
       </div>
     </div>
   </div>
@@ -443,57 +456,57 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <section id="experience">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label reveal">Experience</span>
-      <h2 class="reveal" style="--d:.05s">Shipping, mentoring <em>and leading.</em></h2>
+      <span class="label reveal" data-i18n="exp_label">Experience</span>
+      <h2 class="reveal" style="--d:.05s" data-i18n-html="exp_title">Shipping, optimizing <em>and mentoring.</em></h2>
     </div>
 
     <div class="xp">
       <div class="xi reveal">
-        <div class="xd">Jul 2026 — Present</div>
+        <div class="xd" data-i18n="xp1_date">Jul 2026 — Present</div>
         <div>
-          <div class="xr">Software Developer Intern</div>
-          <div class="xo">Wadhwa Consultancy</div>
-          <p style="color:var(--muted);font-size:.96rem;margin-bottom:1rem">Working with an engineering team to develop and maintain three cross-platform mobile applications for Android and iOS.</p>
+          <div class="xr" data-i18n="xp1_role">Software Developer Intern</div>
+          <div class="xo" data-i18n="xp1_org">Wadhwa Consultancy · Delhi, India</div>
+          <p style="color:var(--muted);font-size:.96rem;margin-bottom:1rem" data-i18n="xp1_intro">Engineering multi-tenant NestJS/PostgreSQL backends and cross-platform Flutter applications serving 5,000+ active users across Android and iOS.</p>
           <ul>
-            <li>Develop cross-platform mobile features using Flutter.</li>
-            <li>Implement frontend and backend features, REST APIs and database integrations.</li>
-            <li>Contribute to connected-device and smart hardware integrations.</li>
-            <li>Deliver application enhancements, debugging and feature updates collaboratively.</li>
+            <li data-i18n-html="xp1_b1"><strong>Backend APIs &amp; Query Optimization:</strong> Built 22+ REST endpoints and 7 PostgreSQL migrations across two NestJS/TypeScript backends; eliminated N+1 stock queries via bulk aggregation and cut warranty API payloads by 55.6% (18 to 8 fields) and DB column reads by 66.7% (18 to 6 columns) via Prisma projections.</li>
+            <li data-i18n-html="xp1_b2"><strong>Fault Tolerance &amp; Concurrency:</strong> Engineered resilient warranty sync pipelines with 15s timeouts, atomic Prisma.$transaction upserts, and automatic PostgreSQL fallback caching to prevent downtime; eliminated stall-assignment race conditions using pessimistic row locking (SELECT FOR UPDATE).</li>
+            <li data-i18n-html="xp1_b3"><strong>Auth Security &amp; Dynamic Schemas:</strong> Implemented CSPRNG 6-digit OTP and 256-bit password-reset flows (5-min TTL, 5-attempt lockout, Azure Communication Services email delivery), 4-tier RBAC with session revocation, and a PostgreSQL JSONB form engine (12 field types) eliminating multi-table joins.</li>
+            <li data-i18n-html="xp1_b4"><strong>Offline-First Caching &amp; Native Bridges:</strong> Architected a SQLite Stale-While-Revalidate engine (1-hour TTL, 7-day sync gating, concurrency capped at 4–5/batch) and Android (Kotlin) / iOS (Swift) bridges for live IoT telemetry and BLE/Wi-Fi recovery across 3 Flutter apps (5,000+ active users).</li>
+            <li data-i18n-html="xp1_b5"><strong>Client Latency &amp; Asset Optimization:</strong> Cut bundled binary asset sizes by 78.6% (14.02 to 3.00 MiB) and 71.6% (1.86 MB to 529 KB) via network-backed image caching and asset pruning; eliminated client N+1 catalog fetches and reduced weather/AQI API calls using 30-minute and 24-hour TTL caches.</li>
           </ul>
           <div class="tags" style="margin-top:1.2rem">
-            <span class="tag">52 merged pull requests</span>
-            <span class="tag">5 repositories</span>
-            <span class="tag">3 mobile applications</span>
+            <span class="tag" data-i18n="xp1_t1">22+ REST endpoints</span>
+            <span class="tag" data-i18n="xp1_t2">55.6% smaller payloads</span>
+            <span class="tag" data-i18n="xp1_t3">5,000+ active users</span>
           </div>
-          <p style="color:var(--muted);font-size:.88rem;margin-top:.4rem"><strong style="color:var(--ink);font-weight:500">Technology:</strong> Flutter · TypeScript · Node.js · NestJS · PostgreSQL · Prisma · MongoDB · Mongoose · Jest · AWS SDK · Azure · Cloudinary · SWC</p>
+          <p style="color:var(--muted);font-size:.88rem;margin-top:.4rem"><strong style="color:var(--ink);font-weight:500" data-i18n="xp1_tech_lbl">Technology:</strong> TypeScript · Node.js · NestJS · PostgreSQL · Prisma · Flutter · SQLite · Kotlin · Swift · Azure</p>
         </div>
       </div>
       <div class="xi reveal">
-        <div class="xd">Jul 2025 — Feb 2026</div>
+        <div class="xd" data-i18n="xp2_date">Jul 2025 — Feb 2026</div>
         <div>
-          <div class="xr">Open Source Mentor</div>
+          <div class="xr" data-i18n="xp2_role">Open Source Mentor</div>
           <div class="xo">GirlScript Summer of Code · DraftDeckAI</div>
           <ul>
-            <li>Reviewed contributor pull requests and guided feature work on DraftDeckAI, an AI document-creation platform with 250+ forks.</li>
+            <li data-i18n="xp2_b1">Reviewed contributor pull requests, guided architecture decisions, and supported open-source workflows on DraftDeckAI (250+ forks).</li>
           </ul>
         </div>
       </div>
       <div class="xi reveal">
-        <div class="xd">Jul 2025 — Dec 2025</div>
+        <div class="xd" data-i18n="xp3_date">2025</div>
         <div>
-          <div class="xr">Campus Ambassador &amp; Mentor</div>
-          <div class="xo">E-Cell, IIT Bombay</div>
+          <div class="xr" data-i18n="xp3_role">Technical Event Lead</div>
+          <div class="xo">GeekRoom</div>
           <ul>
-            <li>Mentored 15 student teams through Eureka! Junior.</li>
-            <li>Represented E-Cell, IIT Bombay on campus and drove student participation.</li>
+            <li data-i18n="xp3_b1">Organized hands-on technical workshops, coding sessions, and developer community events across Delhi NCR.</li>
           </ul>
         </div>
       </div>
     </div>
 
     <div class="edu">
-      <div class="reveal"><h4>Education</h4><p><strong>Bachelor of Computer Applications (BCA), AI/ML</strong><br>Chaudhary Charan Singh University (CCSU) · expected July 2027<br>CGPA 8.1/10 · available full-time from June 2027</p></div>
-      <div class="reveal" style="--d:.08s"><h4>Certifications</h4><p>Oracle OCI Generative AI Professional · Oracle Cloud Infrastructure Classic 2025 Associate Architect · Harvard CS50 Python · Cisco Python and Network Defense</p></div>
+      <div class="reveal"><h4 data-i18n="edu_title">Education</h4><p data-i18n-html="edu_body"><strong>Bachelor of Computer Applications (BCA), AI &amp; ML</strong><br>Chaudhary Charan Singh University (CCSU) · Expected July 2027<br>CGPA 8.2/10 · Open to 2027 SWE Internships</p></div>
+      <div class="reveal" style="--d:.08s"><h4 data-i18n="cert_title">Certifications</h4><p data-i18n="cert_body">Google Cloud Gen AI Academy · HarvardX CS50W (Web Programming with Python &amp; JS) · Oracle OCI Generative AI Professional</p></div>
     </div>
   </div>
 </section>
@@ -501,51 +514,54 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <section id="skills">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label reveal">Skills</span>
-      <h2 class="reveal" style="--d:.05s">What I <em>work with.</em></h2>
-      <p class="lead reveal" style="--d:.1s">Grouped by how I've actually used them, in projects and in production.</p>
+      <span class="label reveal" data-i18n="skills_label">Skills</span>
+      <h2 class="reveal" style="--d:.05s" data-i18n-html="skills_title">What I <em>work with.</em></h2>
+      <p class="lead reveal" style="--d:.1s" data-i18n="skills_lead">Grouped by how I've actually used them, in production systems and research projects.</p>
     </div>
 
     <div class="skills">
-      <div class="sk reveal"><h3>Languages</h3><div class="chips">
-        <span class="chip" style="--c:0">C</span><span class="chip" style="--c:1">C++</span><span class="chip" style="--c:2">Rust</span><span class="chip" style="--c:3">C#</span><span class="chip" style="--c:4">Python</span><span class="chip" style="--c:5">TypeScript</span><span class="chip" style="--c:6">Dart</span><span class="chip" style="--c:7">SQL</span><span class="chip" style="--c:8">x86 assembly</span></div></div>
-      <div class="sk reveal"><h3>Systems &amp; CS fundamentals</h3><div class="chips">
-        <span class="chip" style="--c:0">OS internals</span><span class="chip" style="--c:1">Paging &amp; scheduling</span><span class="chip" style="--c:2">Syscalls</span><span class="chip" style="--c:3">Data structures &amp; algorithms</span><span class="chip" style="--c:4">Concurrency &amp; parallelism</span><span class="chip" style="--c:5">Raft consensus</span><span class="chip" style="--c:6">LSM tree · Bitcask · WAL</span><span class="chip" style="--c:7">Caching</span><span class="chip" style="--c:8">TCP/IP · DNS · DHCP</span><span class="chip" style="--c:9">BSD sockets</span><span class="chip" style="--c:10">System design</span></div></div>
-      <div class="sk reveal"><h3>Backend</h3><div class="chips">
-        <span class="chip" style="--c:0">NestJS</span><span class="chip" style="--c:1">Node.js</span><span class="chip" style="--c:2">REST API design</span><span class="chip" style="--c:3">PostgreSQL (Neon)</span><span class="chip" style="--c:4">Schema design</span><span class="chip" style="--c:5">Migrations</span><span class="chip" style="--c:6">Flutter</span></div></div>
-      <div class="sk reveal"><h3>Infrastructure &amp; testing</h3><div class="chips">
-        <span class="chip" style="--c:0">Linux</span><span class="chip" style="--c:1">Docker</span><span class="chip" style="--c:2">GitHub Actions CI/CD</span><span class="chip" style="--c:3">Azure</span><span class="chip" style="--c:4">Google Cloud</span><span class="chip" style="--c:5">Prometheus / Grafana</span><span class="chip" style="--c:6">Git · GDB · QEMU</span><span class="chip" style="--c:7">Unit &amp; integration testing</span><span class="chip" style="--c:8">libFuzzer · AddressSanitizer</span><span class="chip" style="--c:9">Model-based &amp; crash-consistency testing</span><span class="chip" style="--c:10">Benchmarking &amp; profiling</span></div></div>
-      <div class="sk reveal"><h3>Competitive programming</h3><div class="chips">
-        <span class="chip" style="--c:0">CodeChef 4-star (Div 2)</span><span class="chip" style="--c:1">Rating 1901</span><span class="chip" style="--c:2">LeetCode contest rating 1570</span><span class="chip" style="--c:3">158 LeetCode problems solved</span></div></div>
+      <div class="sk reveal"><h3 data-i18n="sk_cat1">Languages</h3><div class="chips">
+        <span class="chip" style="--c:0">TypeScript</span><span class="chip" style="--c:1">JavaScript</span><span class="chip" style="--c:2">Rust</span><span class="chip" style="--c:3">C#</span><span class="chip" style="--c:4">Python</span><span class="chip" style="--c:5">C</span><span class="chip" style="--c:6">C++</span><span class="chip" style="--c:7">Dart</span><span class="chip" style="--c:8">SQL</span></div></div>
+      <div class="sk reveal"><h3 data-i18n="sk_cat2">Backend &amp; databases</h3><div class="chips">
+        <span class="chip" style="--c:0">Node.js</span><span class="chip" style="--c:1">NestJS</span><span class="chip" style="--c:2">PostgreSQL</span><span class="chip" style="--c:3">Prisma</span><span class="chip" style="--c:4">REST APIs</span><span class="chip" style="--c:5">JWT / RBAC</span><span class="chip" style="--c:6">Redis (RESP2)</span><span class="chip" style="--c:7">SQLite</span></div></div>
+      <div class="sk reveal"><h3 data-i18n="sk_cat3">Systems &amp; CS fundamentals</h3><div class="chips">
+        <span class="chip" style="--c:0" data-i18n="chip_ds">Distributed systems</span><span class="chip" style="--c:1" data-i18n="chip_raft">Raft consensus</span><span class="chip" style="--c:2">LSM-Tree · Bitcask · WAL</span><span class="chip" style="--c:3" data-i18n="chip_conc">Concurrency &amp; locking</span><span class="chip" style="--c:4" data-i18n="chip_os">OS internals</span><span class="chip" style="--c:5">TCP/IP</span><span class="chip" style="--c:6" data-i18n="chip_sd">System design</span><span class="chip" style="--c:7" data-i18n="chip_dsa">Data structures &amp; algorithms</span></div></div>
+      <div class="sk reveal"><h3 data-i18n="sk_cat4">Cloud, DevOps &amp; observability</h3><div class="chips">
+        <span class="chip" style="--c:0">Docker</span><span class="chip" style="--c:1">Azure</span><span class="chip" style="--c:2">AWS SDK</span><span class="chip" style="--c:3">Linux</span><span class="chip" style="--c:4">Git · GitHub Actions</span><span class="chip" style="--c:5">Prometheus / Grafana</span><span class="chip" style="--c:6">libFuzzer · QEMU · GDB</span><span class="chip" style="--c:7" data-i18n="chip_bench">Benchmarking &amp; profiling</span></div></div>
+      <div class="sk reveal"><h3 data-i18n="sk_cat5">Mobile &amp; native</h3><div class="chips">
+        <span class="chip" style="--c:0">Flutter</span><span class="chip" style="--c:1">Android (Kotlin MethodChannel)</span><span class="chip" style="--c:2">iOS (Swift)</span><span class="chip" style="--c:3" data-i18n="chip_swr">Offline-first (SWR)</span></div></div>
+      <div class="sk reveal"><h3 data-i18n="sk_cat6">Competitive programming</h3><div class="chips">
+        <span class="chip" style="--c:0" data-i18n="chip_cc1">CodeChef 4-Star (Div 2)</span><span class="chip" style="--c:1" data-i18n="chip_cc2">Max Rating 1971</span><span class="chip" style="--c:2" data-i18n="chip_cc3">Global Rank 1310</span><span class="chip" style="--c:3" data-i18n="chip_cc4">Country Rank 1084</span><span class="chip" style="--c:4" data-i18n="chip_lc">LeetCode 404 Solved</span></div></div>
     </div>
   </div>
 </section>
 
 <section id="contact">
   <div class="wrap contact">
-    <span class="label reveal">Contact</span>
-    <h2 class="reveal" style="--d:.05s">Let's build something <em>solid.</em></h2>
+    <span class="label reveal" data-i18n="contact_label">Contact</span>
+    <h2 class="reveal" style="--d:.05s" data-i18n-html="contact_title">Let's build something <em>solid.</em></h2>
     <a class="mail reveal" style="--d:.1s" href="mailto:sakshamkapoor810@gmail.com">sakshamkapoor810@gmail.com</a>
     <div class="cta-row reveal" style="--d:.15s">
-      <a class="btn btn-dark" href="mailto:sakshamkapoor810@gmail.com">Send an email <span class="arr">→</span></a>
-      <button class="btn" id="copyEmail" type="button">Copy email</button>
+      <a class="btn btn-dark" href="mailto:sakshamkapoor810@gmail.com"><span data-i18n="contact_send">Send an email</span> <span class="arr">→</span></a>
+      <button class="btn" id="copyEmail" type="button" data-i18n="contact_copy">Copy email</button>
     </div>
 
     <div class="cgrid">
       <div class="links reveal">
         <a href="https://github.com/Saksham932007" target="_blank" rel="noopener"><span>GitHub</span><span>github.com/Saksham932007 ↗</span></a>
         <a href="https://linkedin.com/in/sakshamkapoor-eng" target="_blank" rel="noopener"><span>LinkedIn</span><span>sakshamkapoor-eng ↗</span></a>
-        <a href="https://drive.google.com/file/d/1zrezfaRy4JHu9dv6utTG8oxc7ShOcYR0/view?usp=sharing" target="_blank" rel="noopener"><span>Résumé</span><span>View PDF ↗</span></a>
-        <a href="#top"><span>Location</span><span>Delhi, India</span></a>
+        <a href="https://drive.google.com/file/d/1zrezfaRy4JHu9dv6utTG8oxc7ShOcYR0/view?usp=sharing" target="_blank" rel="noopener"><span data-i18n="link_resume">Résumé</span><span data-i18n="link_pdf">View PDF ↗</span></a>
+        <a href="https://zenodo.org/records/23295261" target="_blank" rel="noopener"><span>Zenodo</span><span data-i18n="link_study">Observability Study ↗</span></a>
+        <a href="#top"><span data-i18n="link_loc">Location</span><span data-i18n="link_delhi">Delhi, India</span></a>
       </div>
       <div class="looking reveal" style="--d:.08s">
-        <h3>Currently looking for</h3>
+        <h3 data-i18n="looking_title">Currently looking for</h3>
         <ul>
-          <li><strong>Role:</strong> full-time software engineer in backend, systems or infrastructure</li>
-          <li><strong>Where:</strong> Delhi NCR, Bengaluru, Hyderabad, Pune or remote</li>
-          <li><strong>Background:</strong> Software Developer Intern at Wadhwa Consultancy; BCA (AI/ML), CGPA 8.1/10, expected July 2027</li>
-          <li><strong>Available:</strong> full-time from June 2027; final examinations complete May 2027</li>
-          <li><strong>Strengths:</strong> C, Rust, C#, NestJS, testing, benchmarking, debugging</li>
+          <li data-i18n-html="look_1"><strong>Role:</strong> Software Engineering Internships in backend, distributed systems or infrastructure</li>
+          <li data-i18n-html="look_2"><strong>Timeline:</strong> 2027 internships (Winter/Spring 6-month or Summer 2027)</li>
+          <li data-i18n-html="look_3"><strong>Where:</strong> Delhi NCR, Bengaluru, Hyderabad, Pune or remote</li>
+          <li data-i18n-html="look_4"><strong>Background:</strong> Software Developer Intern at Wadhwa Consultancy; BCA (AI &amp; ML), CGPA 8.2/10, expected July 2027</li>
+          <li data-i18n-html="look_5"><strong>Core stack:</strong> TypeScript, NestJS, PostgreSQL, Rust, C#, Docker, Flutter</li>
         </ul>
       </div>
     </div>
@@ -556,12 +572,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
 <footer>
   <div class="wrap">
     <span>© <span id="year">2026</span> Saksham Kapoor</span>
-    <span>Understand the layer below.</span>
+    <span data-i18n="footer_tag">Understand the layer below.</span>
   </div>
 </footer>
 
 <button class="top" id="toTop" aria-label="Back to top">↑</button>
-<div class="toast" id="toast" role="status">Email copied</div>
+<div class="toast" id="toast" role="status" data-i18n="toast_copied">Email copied</div>
 
 <script>
 (function(){
@@ -569,6 +585,312 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem
   var $=function(s,c){return (c||document).querySelector(s)};
   var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
   var root=document.documentElement;
+
+  var I18N={
+    en:{
+      langAttr:'en',
+      pageTitle:'Saksham Kapoor | Software Engineering Intern — Backend & Distributed Systems',
+      heroAria:'I build the software that runs beneath the app.',
+      heroWords:[
+        {t:'I'},{t:'build'},{t:'the'},{t:'software'},{t:'that'},{t:'runs'},{t:'beneath',em:true},{t:'the'},{t:'app.'}
+      ],
+      nav_about:'About',nav_work:'Work',nav_research:'Research',nav_experience:'Experience',nav_skills:'Skills',nav_contact:'Get in touch',
+      hero_status:'Open to 2027 SWE Internships · Graduating July 2027',
+      hero_sub:'I\'m Saksham, a backend and distributed systems engineering intern graduating in July 2027. At Wadhwa Consultancy, I build production NestJS/PostgreSQL APIs and offline-first Flutter apps serving 5,000+ users. Outside work, I\'ve built RustRedis (backed by a 29,520-run Zenodo observability study), KestrelCache (a persistent Raft-replicated database), and StratumOS (an x86 OS kernel).',
+      hero_cta_work:'View my work',hero_cta_resume:'View résumé',
+      stack_title:'The stack',stack_dir:'top → bottom',
+      stack_l0:'Application',stack_e0:'where most start',
+      stack_l1:'Services & APIs',stack_e1:'NestJS · PostgreSQL',
+      stack_l2:'Runtime',stack_e2:'Tokio · .NET 9',
+      stack_l3:'Kernel',stack_e3:'StratumOS',
+      stack_l4:'Hardware',stack_e4:'drivers · SMP',
+      stack_foot:'understand the layer below',
+      stat_1:'Active users across 3 production apps',
+      stat_2:'Benchmark runs across 14 Azure VMs',
+      stat_3:'Database tests, CI on 3 OSes',
+      stat_4:'Kernel assertions automated in CI',
+      about_label:'About',
+      about_big:'I started writing code at 12, driven less by building apps than by wanting to understand what happens <em>beneath</em> them.',
+      about_p1:'That curiosity has taken me steadily down the stack, and back up with more rigor each time: <strong>backend architecture</strong> and <strong>distributed storage</strong>, <strong>operating systems</strong>, and <strong>empirical research</strong> that turns measurement into evidence.',
+      about_p2:'Since <strong>July 2026</strong>, I\'ve been working as a <strong>Software Developer Intern</strong> at <strong>Wadhwa Consultancy</strong>, shipping 22+ NestJS/PostgreSQL REST endpoints, eliminating N+1 bottlenecks, enforcing concurrency safety with pessimistic row locking, and architecting offline-first SQLite caching and native Kotlin/Swift bridges across three production Flutter apps serving 5,000+ users.',
+      about_p3:'I mentor open-source contributors through GirlScript Summer of Code and lead technical events with GeekRoom. In competitive programming, I am a <strong>CodeChef 4-Star</strong> (Div 2, max rating <strong>1971</strong>, Global Rank 1310, Country Rank 1084) with <strong>404 problems solved</strong> on LeetCode.',
+      fact_k1:'Looking for',fact_v1:'2027 SWE Internships<small>Backend, distributed systems &amp; infrastructure</small>',
+      fact_k2:'Experience',fact_v2:'Software Developer Intern<small>Wadhwa Consultancy · Jul 2026–Present</small>',
+      fact_k3:'Education',fact_v3:'BCA (AI &amp; ML), CCSU<small>CGPA 8.2/10 · Expected July 2027</small>',
+      fact_k4:'Based in',fact_v4:'Delhi, India<small>Open to NCR, Bengaluru, Hyderabad, Pune or remote</small>',
+      work_label:'Selected work',
+      work_title:'Systems built from <em>first principles.</em>',
+      work_lead:'Three flagship systems projects, each tested and measured. Every number comes directly from the repository.',
+      view_github:'View on GitHub',view_zenodo:'Zenodo DOI',
+      p1_kind:'Async Redis-compatible server & empirical study · Rust / Tokio',
+      p1_desc:'A ~3,500-line asynchronous Redis-compatible server in Rust (Tokio) supporting RESP2 framing, pluggable mutex/sharded keyspace stores, Append-Only File (AOF) crash recovery, Pub/Sub, and eight interchangeable telemetry collectors. Built as the research artifact for an empirical Zenodo study measuring high-cardinality observability overhead versus lock contention across 14 Azure VMs, with the RESP parser hardened against 29.3M+ fuzzing executions.',
+      p1_m1:'Randomized benchmark trials',p1_m2:'Dedicated Azure VMs',p1_m3:'Parser fuzzing executions',p1_m4:'Cardinality cost vs lock saving',
+      p2_kind:'Persistent, Raft-replicated key-value store · C# / .NET 9',
+      p2_desc:'A Redis-RESP-compatible distributed key-value database in C#/.NET 9 with two interchangeable storage engines: a Bitcask append-only log and an LSM-tree featuring Write-Ahead Logging (WAL), memtables, levelled SSTables, Bloom filters, and MVCC snapshots. The replicated engine implements Raft leader election, log replication, snapshotting, and joint-consensus membership changes with group-commit write batching, validated under simulated network partitions with up to 40% packet loss.',
+      p2_m1:'Automated tests, CI on 3 OSes',p2_m2:'GET operations per second',p2_m3:'Batched write throughput via group commit',p2_m4:'Packet-loss partition validation',
+      p3_kind:'x86 operating system kernel & bootloader · C11, x86 assembly, RISC-V 64',
+      p3_desc:'An x86 operating-system kernel and bootloader written from scratch in C11 and assembly. It transitions from BIOS real mode to preemptively scheduled ring-3 processes with PAE paging, isolated address spaces, copy-on-write fork/exec, FAT16/VFS, four-CPU SMP, and an e1000 TCP/IP network stack. Hardware-enforced NX/W^X, SMEP, SMAP, and guard pages harden the kernel/user boundary, with shared subsystems ported to RISC-V 64.',
+      p3_m1:'Lines of C and x86 assembly',p3_m2:'Assertions across host, kernel & QEMU CI',p3_m3:'Malformed syscall fuzz runs from ring 3',p3_m4:'Architecture-independent RISC-V code reuse',
+      res_label:'Research',
+      res_title:'What does observability <em>really</em> cost?',
+      res_badge:'Published on Zenodo · DOI: 10.5281/zenodo.23295261',
+      res_p1:'An empirical systems study of per-command observability overhead on a concurrent Rust/Tokio key-value server. The experiment comprises 29,520 randomized benchmark trials across 14 dedicated Azure VMs, three workload patterns, and concurrency levels from 100 to 3,000 clients, using Randomized Multiple Interleaved Trials and run-clustered confidence intervals to isolate cloud noise.',
+      res_p2:'In the main comparison, a high-cardinality metric label costs <strong>0.87 percentage points</strong> of throughput, while replacing a global mutex with a 64-way sharded map saves <strong>0.52 percentage points</strong>. Every table, figure, and statistical test is reproducible from the archived Zenodo artifact and GitHub repository.',
+      res_cta_read:'Read on Zenodo',res_cta_code:'View the code ↗',
+      chart_title:'Throughput effect · percentage points',
+      chart_l1:'High-cardinality metric label (cost)',
+      chart_l2:'Global mutex → 64-way sharded map (saved)',
+      chart_note:'The label cost <b>1.66×</b> more than the sharding saved.',
+      exp_label:'Experience',
+      exp_title:'Shipping, optimizing <em>and mentoring.</em>',
+      xp1_date:'Jul 2026 — Present',xp1_role:'Software Developer Intern',xp1_org:'Wadhwa Consultancy · Delhi, India',
+      xp1_intro:'Engineering multi-tenant NestJS/PostgreSQL backends and cross-platform Flutter applications serving 5,000+ active users across Android and iOS.',
+      xp1_b1:'<strong>Backend APIs &amp; Query Optimization:</strong> Built 22+ REST endpoints and 7 PostgreSQL migrations across two NestJS/TypeScript backends; eliminated N+1 stock queries via bulk aggregation and cut warranty API payloads by 55.6% (18 to 8 fields) and DB column reads by 66.7% (18 to 6 columns) via Prisma projections.',
+      xp1_b2:'<strong>Fault Tolerance &amp; Concurrency:</strong> Engineered resilient warranty sync pipelines with 15s timeouts, atomic Prisma.$transaction upserts, and automatic PostgreSQL fallback caching to prevent downtime; eliminated stall-assignment race conditions using pessimistic row locking (SELECT FOR UPDATE).',
+      xp1_b3:'<strong>Auth Security &amp; Dynamic Schemas:</strong> Implemented CSPRNG 6-digit OTP and 256-bit password-reset flows (5-min TTL, 5-attempt lockout, Azure Communication Services email delivery), 4-tier RBAC with session revocation, and a PostgreSQL JSONB form engine (12 field types) eliminating multi-table joins.',
+      xp1_b4:'<strong>Offline-First Caching &amp; Native Bridges:</strong> Architected a SQLite Stale-While-Revalidate engine (1-hour TTL, 7-day sync gating, concurrency capped at 4–5/batch) and Android (Kotlin) / iOS (Swift) bridges for live IoT telemetry and BLE/Wi-Fi recovery across 3 Flutter apps (5,000+ active users).',
+      xp1_b5:'<strong>Client Latency &amp; Asset Optimization:</strong> Cut bundled binary asset sizes by 78.6% (14.02 to 3.00 MiB) and 71.6% (1.86 MB to 529 KB) via network-backed image caching and asset pruning; eliminated client N+1 catalog fetches and reduced weather/AQI API calls using 30-minute and 24-hour TTL caches.',
+      xp1_t1:'22+ REST endpoints',xp1_t2:'55.6% smaller payloads',xp1_t3:'5,000+ active users',xp1_tech_lbl:'Technology:',
+      xp2_date:'Jul 2025 — Feb 2026',xp2_role:'Open Source Mentor',
+      xp2_b1:'Reviewed contributor pull requests, guided architecture decisions, and supported open-source workflows on DraftDeckAI (250+ forks).',
+      xp3_date:'2025',xp3_role:'Technical Event Lead',
+      xp3_b1:'Organized hands-on technical workshops, coding sessions, and developer community events across Delhi NCR.',
+      edu_title:'Education',
+      edu_body:'<strong>Bachelor of Computer Applications (BCA), AI &amp; ML</strong><br>Chaudhary Charan Singh University (CCSU) · Expected July 2027<br>CGPA 8.2/10 · Open to 2027 SWE Internships',
+      cert_title:'Certifications',
+      cert_body:'Google Cloud Gen AI Academy · HarvardX CS50W (Web Programming with Python & JS) · Oracle OCI Generative AI Professional',
+      skills_label:'Skills',skills_title:'What I <em>work with.</em>',
+      skills_lead:'Grouped by how I\'ve actually used them, in production systems and research projects.',
+      sk_cat1:'Languages',sk_cat2:'Backend & databases',sk_cat3:'Systems & CS fundamentals',sk_cat4:'Cloud, DevOps & observability',sk_cat5:'Mobile & native',sk_cat6:'Competitive programming',
+      chip_ds:'Distributed systems',chip_raft:'Raft consensus',chip_conc:'Concurrency & locking',chip_os:'OS internals',chip_sd:'System design',chip_dsa:'Data structures & algorithms',chip_bench:'Benchmarking & profiling',chip_swr:'Offline-first (SWR)',
+      chip_cc1:'CodeChef 4-Star (Div 2)',chip_cc2:'Max Rating 1971',chip_cc3:'Global Rank 1310',chip_cc4:'Country Rank 1084',chip_lc:'LeetCode 404 Solved',
+      contact_label:'Contact',contact_title:'Let\'s build something <em>solid.</em>',
+      contact_send:'Send an email',contact_copy:'Copy email',
+      link_resume:'Résumé',link_pdf:'View PDF ↗',link_study:'Observability Study ↗',link_loc:'Location',link_delhi:'Delhi, India',
+      looking_title:'Currently looking for',
+      look_1:'<strong>Role:</strong> Software Engineering Internships in backend, distributed systems or infrastructure',
+      look_2:'<strong>Timeline:</strong> 2027 internships (Winter/Spring 6-month or Summer 2027)',
+      look_3:'<strong>Where:</strong> Delhi NCR, Bengaluru, Hyderabad, Pune or remote',
+      look_4:'<strong>Background:</strong> Software Developer Intern at Wadhwa Consultancy; BCA (AI &amp; ML), CGPA 8.2/10, expected July 2027',
+      look_5:'<strong>Core stack:</strong> TypeScript, NestJS, PostgreSQL, Rust, C#, Docker, Flutter',
+      footer_tag:'Understand the layer below.',
+      toast_copied:'Email copied'
+    },
+    kr:{
+      langAttr:'ko',
+      pageTitle:'Saksham Kapoor | 소프트웨어 엔지니어링 인턴 — 백엔드 & 분산 시스템',
+      heroAria:'앱 아래에서 동작하는 소프트웨어를 만듭니다.',
+      heroWords:[
+        {t:'앱'},{t:'아래에서',em:true},{t:'동작하는'},{t:'소프트웨어를'},{t:'만듭니다.'}
+      ],
+      nav_about:'소개',nav_work:'프로젝트',nav_research:'연구',nav_experience:'경력',nav_skills:'기술',nav_contact:'연락하기',
+      hero_status:'2027 SWE 인턴십 구직 중 · 2027년 7월 졸업 예정',
+      hero_sub:'2027년 7월 졸업 예정인 백엔드·분산 시스템 엔지니어링 인턴 Saksham입니다. Wadhwa Consultancy에서 5,000명 이상의 사용자를 지원하는 프로덕션 NestJS/PostgreSQL API와 오프라인 우선 Flutter 앱을 개발하고 있습니다. 또한 RustRedis(29,520회 벤치마크 Zenodo 논문), KestrelCache(Raft 기반 영속 KV 스토어), StratumOS(x86 OS 커널)를 직접 구축했습니다.',
+      hero_cta_work:'프로젝트 보기',hero_cta_resume:'이력서 보기',
+      stack_title:'시스템 스택',stack_dir:'상위 → 하위',
+      stack_l0:'애플리케이션',stack_e0:'대부분의 시작점',
+      stack_l1:'서비스 & API',stack_e1:'NestJS · PostgreSQL',
+      stack_l2:'런타임',stack_e2:'Tokio · .NET 9',
+      stack_l3:'커널',stack_e3:'StratumOS',
+      stack_l4:'하드웨어',stack_e4:'드라이버 · SMP',
+      stack_foot:'한 단계 아래의 계층을 이해하다',
+      stat_1:'3개 프로덕션 앱 활성 사용자',
+      stat_2:'Azure VM 14대 벤치마크 실행 횟수',
+      stat_3:'3개 OS CI 자동화 데이터베이스 테스트',
+      stat_4:'CI에서 자동 검증된 커널 어서션',
+      about_label:'소개',
+      about_big:'12살에 처음 코드를 작성한 이후, 단순히 앱을 만드는 것보다 그 <em>아래</em>에서 실제로 무슨 일이 일어나는지 이해하는 데 더 깊이 빠져들었습니다.',
+      about_p1:'그 호기심은 저를 스택의 바닥까지 이끌었고, 매번 더 엄격한 기준을 갖고 다시 올라오게 만들었습니다. <strong>백엔드 아키텍처</strong>와 <strong>분산 스토리지</strong>, <strong>운영체제</strong>, 그리고 측정을 근거로 바꾸는 <strong>실증 성능 연구</strong>로 이어졌습니다.',
+      about_p2:'<strong>2026년 7월</strong>부터 <strong>Wadhwa Consultancy</strong>에서 <strong>소프트웨어 개발자 인턴</strong>으로 근무하며 22개 이상의 NestJS/PostgreSQL REST 엔드포인트를 구축하고, N+1 병목을 제거하며, 비관적 행 잠금으로 동시성 안전을 보장했습니다. 또한 5,000명 이상의 사용자를 지원하는 3개 프로덕션 Flutter 앱에서 오프라인 우선 SQLite 캐싱과 Kotlin/Swift 네이티브 브리지를 설계했습니다.',
+      about_p3:'GirlScript Summer of Code 오픈소스 멘토 및 GeekRoom 기술 이벤트 리드로 활동해 왔습니다. 알고리즘 경쟁 프로그래밍에서는 <strong>CodeChef 4-Star</strong>(Div 2, 최고 레이팅 <strong>1971</strong>, 글로벌 1310위, 인도 1084위)이며 LeetCode <strong>404문제</strong>를 해결했습니다.',
+      fact_k1:'희망 포지션',fact_v1:'2027 SWE 인턴십<small>백엔드, 분산 시스템 및 인프라</small>',
+      fact_k2:'실무 경력',fact_v2:'소프트웨어 개발자 인턴<small>Wadhwa Consultancy · 2026년 7월–현재</small>',
+      fact_k3:'학력',fact_v3:'BCA (AI &amp; ML), CCSU<small>학점 8.2/10 · 2027년 7월 졸업 예정</small>',
+      fact_k4:'거주지',fact_v4:'인도 델리<small>델리 NCR, 벵갈루루, 하이데라바드, 푸네 및 원격 근무 가능</small>',
+      work_label:'주요 프로젝트',
+      work_title:'<em>바닥부터</em> 설계한 시스템.',
+      work_lead:'직접 테스트하고 측정한 세 가지 핵심 시스템 프로젝트입니다. 모든 수치는 저장소에서 검증 가능합니다.',
+      view_github:'GitHub에서 보기',view_zenodo:'Zenodo 논문',
+      p1_kind:'비동기 Redis 호환 서버 & 실증 연구 · Rust / Tokio',
+      p1_desc:'RESP2 프레이밍, 교체 가능한 Mutex/샤딩 키스페이스, AOF 장애 복구, Pub/Sub 및 8종의 교체형 텔레메트리 수집기를 갖춘 ~3,500줄 규모의 Rust(Tokio) 비동기 Redis 호환 서버입니다. 14대의 Azure VM에서 고카디널리티 관측 오버헤드와 락 경합을 비교한 Zenodo 실증 연구의 아티팩트로 구축했으며, 2,930만 회 이상의 퍼징 테스트로 RESP 파서를 검증했습니다.',
+      p1_m1:'무작위 교차 벤치마크 실행',p1_m2:'전용 Azure VM 노드',p1_m3:'파서 퍼징 실행 횟수',p1_m4:'락 절감 대비 카디널리티 비용',
+      p2_kind:'영속성 Raft 복제 키-값 데이터베이스 · C# / .NET 9',
+      p2_desc:'Bitcask 추가 전용 로그와 WAL·멤테이블·레벨드 SSTable·블룸 필터·MVCC 스냅샷을 갖춘 LSM-트리의 두 가지 교체형 스토리지 엔진을 제공하는 C#/.NET 9 기반 Redis RESP 호환 분산 KV 데이터베이스입니다. 리더 선출, 로그 복제, 스냅샷, 조인트 합의 멤버십 변경을 포함한 Raft 합의와 그룹 커밋 배치 쓰기를 구현하고, 최대 40% 패킷 손실 네트워크 분할 환경에서 검증했습니다.',
+      p2_m1:'3개 OS CI 자동화 테스트',p2_m2:'초당 GET 처리량',p2_m3:'그룹 커밋 기반 배치 쓰기 향상',p2_m4:'패킷 손실 분할 내결함성 검증',
+      p3_kind:'x86 운영체제 커널 & 부트로더 · C11, x86 어셈블리, RISC-V 64',
+      p3_desc:'C11과 어셈블리로 처음부터 작성한 x86 운영체제 커널 및 부트로더입니다. BIOS 리얼 모드에서 선점형 Ring-3 프로세스까지 전환하며 PAE 페이징, 프로세스별 주소 공간, CoW fork/exec, FAT16/VFS, 4-CPU SMP 및 e1000 TCP/IP 네트워크 스택을 지원합니다. NX/W^X, SMEP, SMAP 및 가드 페이지로 커널/유저 경계를 강화하고 공통 서브시스템을 RISC-V 64로 포팅했습니다.',
+      p3_m1:'C 및 x86 어셈블리 코드 라인',p3_m2:'호스트·커널·QEMU CI 어서션',p3_m3:'Ring 3 비정상 시스템 콜 퍼징',p3_m4:'RISC-V 아키텍처 독립 코드 재사용률',
+      res_label:'연구',
+      res_title:'관측 가능성의 <em>실제</em> 비용은 얼마일까?',
+      res_badge:'Zenodo 게재 · DOI: 10.5281/zenodo.23295261',
+      res_p1:'동시성 Rust/Tokio 키-값 서버에서 명령당 관측(Observability) 오버헤드를 분석한 실증 시스템 연구입니다. 전용 Azure VM 14대, 3가지 워크로드 패턴, 100~3,000명 클라이언트 동시 접속 환경에서 총 29,520회의 무작위 교차 벤치마크(RMIT)와 실행 군집 신뢰구간을 적용해 클라우드 변동을 통제했습니다.',
+      res_p2:'핵심 비교 실험에서 고카디널리티 메트릭 라벨은 처리량을 <strong>0.87%p</strong> 저하시킨 반면, 전역 Mutex를 64-way 샤딩 맵으로 교체해 얻은 개선폭은 <strong>0.52%p</strong>였습니다. 모든 표와 그래프, 통계 검정은 Zenodo 아티팩트와 GitHub 저장소에서 재현 가능합니다.',
+      res_cta_read:'Zenodo에서 읽기',res_cta_code:'코드 보기 ↗',
+      chart_title:'처리량 영향 · 퍼센트포인트 (pp)',
+      chart_l1:'고카디널리티 메트릭 라벨 (비용)',
+      chart_l2:'전역 Mutex → 64-way 샤딩 맵 (절감)',
+      chart_note:'메트릭 라벨 비용이 샤딩 절감 효과보다 <b>1.66배</b> 컸습니다.',
+      exp_label:'경력',
+      exp_title:'개발, 최적화 <em>그리고 멘토링.</em>',
+      xp1_date:'2026년 7월 — 현재',xp1_role:'소프트웨어 개발자 인턴',xp1_org:'Wadhwa Consultancy · 인도 델리',
+      xp1_intro:'5,000명 이상의 Android·iOS 활성 사용자를 지원하는 멀티테넌트 NestJS/PostgreSQL 백엔드와 크로스플랫폼 Flutter 앱을 개발하고 있습니다.',
+      xp1_b1:'<strong>백엔드 API &amp; 쿼리 최적화:</strong> 두 개의 NestJS/TypeScript 백엔드에서 22개 이상의 REST 엔드포인트와 7건의 PostgreSQL 마이그레이션을 구축했으며, 벌크 집계로 N+1 재고 쿼리를 제거하고 Prisma 프로젝션을 통해 보증 API 페이로드를 55.6%(18→8필드), DB 컬럼 읽기를 66.7%(18→6컬럼) 절감했습니다.',
+      xp1_b2:'<strong>내결함성 &amp; 동시성 제어:</strong> 15초 타임아웃, 원자적 Prisma.$transaction 업서트, 장애 시 자동 PostgreSQL 폴백 캐싱을 갖춘 보증 동기화 파이프라인을 구축해 다운타임을 방지하고, 비관적 행 잠금(SELECT FOR UPDATE)으로 마방 배정 경쟁 조건을 제거했습니다.',
+      xp1_b3:'<strong>인증 보안 &amp; 동적 스키마:</strong> CSPRNG 6자리 OTP 및 256비트 비밀번호 재설정 플로우(5분 TTL, 5회 시도 잠금, Azure Communication Services 이메일 발송), 세션 무효화가 포함된 4계층 RBAC, 다중 테이블 조인을 없앤 PostgreSQL JSONB 폼 엔진(12개 필드 타입)을 구현했습니다.',
+      xp1_b4:'<strong>오프라인 우선 캐싱 &amp; 네이티브 브리지:</strong> SQLite Stale-While-Revalidate 엔진(1시간 TTL, 7일 동기화 게이팅, 배치당 4~5건 동시성 제한)과 실시간 IoT 텔레메트리 및 BLE/Wi-Fi 복구를 위한 Android(Kotlin)·iOS(Swift) 브리지를 3개 Flutter 앱(5,000+ 사용자)에 설계했습니다.',
+      xp1_b5:'<strong>클라이언트 지연 및 에셋 최적화:</strong> 네트워크 기반 이미지 캐싱과 에셋 정리로 번들 바이너리 크기를 각각 78.6%(14.02→3.00 MiB)와 71.6%(1.86 MB→529 KB) 줄였으며, 클라이언트 N+1 카탈로그 호출 제거 및 30분/24시간 TTL 캐시로 외부 날씨·AQI API 호출을 절감했습니다.',
+      xp1_t1:'REST 엔드포인트 22+',xp1_t2:'페이로드 55.6% 절감',xp1_t3:'활성 사용자 5,000+',xp1_tech_lbl:'사용 기술:',
+      xp2_date:'2025년 7월 — 2026년 2월',xp2_role:'오픈소스 멘토',
+      xp2_b1:'250회 이상 포크된 AI 문서 생성 플랫폼 DraftDeckAI에서 기여자 PR 리뷰, 아키텍처 가이드 및 오픈소스 협업 워크플로우를 지원했습니다.',
+      xp3_date:'2025',xp3_role:'기술 이벤트 리드',
+      xp3_b1:'델리 NCR 전역에서 실습 중심 기술 워크숍, 코딩 세션 및 개발자 커뮤니티 행사를 기획·운영했습니다.',
+      edu_title:'학력',
+      edu_body:'<strong>컴퓨터응용학사 (BCA), 인공지능 &amp; 머신러닝</strong><br>Chaudhary Charan Singh University (CCSU) · 2027년 7월 졸업 예정<br>학점 8.2/10 · 2027 SWE 인턴십 지원 가능',
+      cert_title:'자격증 및 수료',
+      cert_body:'Google Cloud Gen AI Academy · HarvardX CS50W (Python & JS 웹 프로그래밍) · Oracle OCI Generative AI Professional',
+      skills_label:'기술 스택',skills_title:'주로 <em>다루는 기술.</em>',
+      skills_lead:'프로덕션 서비스와 시스템 연구 프로젝트에서 실제로 검증하며 사용한 기술들입니다.',
+      sk_cat1:'프로그래밍 언어',sk_cat2:'백엔드 & 데이터베이스',sk_cat3:'시스템 & CS 기초',sk_cat4:'클라우드, DevOps & 관측성',sk_cat5:'모바일 & 네이티브',sk_cat6:'경쟁 프로그래밍',
+      chip_ds:'분산 시스템',chip_raft:'Raft 합의 알고리즘',chip_conc:'동시성 & 락 제어',chip_os:'운영체제 내부 구조',chip_sd:'시스템 설계',chip_dsa:'자료구조 & 알고리즘',chip_bench:'벤치마킹 & 프로파일링',chip_swr:'오프라인 우선 (SWR)',
+      chip_cc1:'CodeChef 4-Star (Div 2)',chip_cc2:'최고 레이팅 1971',chip_cc3:'글로벌 1310위',chip_cc4:'인도 1084위',chip_lc:'LeetCode 404문제 해결',
+      contact_label:'연락처',contact_title:'<em>탄탄한</em> 시스템을 함께 만듭시다.',
+      contact_send:'이메일 보내기',contact_copy:'이메일 복사',
+      link_resume:'이력서',link_pdf:'PDF 보기 ↗',link_study:'관측 오버헤드 연구 ↗',link_loc:'위치',link_delhi:'인도 델리',
+      looking_title:'현재 찾고 있는 기회',
+      look_1:'<strong>포지션:</strong> 백엔드, 분산 시스템 또는 인프라 분야 소프트웨어 엔지니어링 인턴십',
+      look_2:'<strong>기간:</strong> 2027년 인턴십 (겨울/봄 6개월 또는 2027년 여름)',
+      look_3:'<strong>근무지:</strong> 델리 NCR, 벵갈루루, 하이데라바드, 푸네 또는 원격 근무',
+      look_4:'<strong>배경:</strong> Wadhwa Consultancy 소프트웨어 개발자 인턴 · BCA (AI &amp; ML), 학점 8.2/10, 2027년 7월 졸업 예정',
+      look_5:'<strong>핵심 스택:</strong> TypeScript, NestJS, PostgreSQL, Rust, C#, Docker, Flutter',
+      footer_tag:'한 단계 아래의 계층을 이해하다.',
+      toast_copied:'이메일이 복사되었습니다'
+    },
+    cn:{
+      langAttr:'zh-CN',
+      pageTitle:'Saksham Kapoor | 软件工程实习生 — 后端与分布式系统',
+      heroAria:'我构建运行在应用底层的系统软件。',
+      heroWords:[
+        {t:'我构建'},{t:'运行在应用'},{t:'底层',em:true},{t:'的'},{t:'系统软件。'}
+      ],
+      nav_about:'关于',nav_work:'项目',nav_research:'研究',nav_experience:'经历',nav_skills:'技能',nav_contact:'联系我',
+      hero_status:'正在寻找 2027 软件工程实习 · 2027年7月毕业',
+      hero_sub:'我是 Saksham，一名专注于后端与分布式系统的软件工程实习生，预计于 2027 年 7 月毕业。目前在 Wadhwa Consultancy 负责服务 5,000+ 用户的生产级 NestJS/PostgreSQL API 及离线优先 Flutter 应用开发。工作之外，我构建了 RustRedis（附带 29,520 次基准测试的 Zenodo 研究）、KestrelCache（基于 Raft 的持久化键值数据库）和 StratumOS（x86 操作系统内核）。',
+      hero_cta_work:'查看项目',hero_cta_resume:'查看简历',
+      stack_title:'技术栈层级',stack_dir:'自上而下',
+      stack_l0:'应用层',stack_e0:'大多数人的起点',
+      stack_l1:'服务与 API',stack_e1:'NestJS · PostgreSQL',
+      stack_l2:'运行时',stack_e2:'Tokio · .NET 9',
+      stack_l3:'内核层',stack_e3:'StratumOS',
+      stack_l4:'硬件层',stack_e4:'驱动 · SMP',
+      stack_foot:'深入理解下一层原理',
+      stat_1:'3 款生产应用活跃用户',
+      stat_2:'14 台 Azure 虚拟机基准测试',
+      stat_3:'3 平台 CI 自动化数据库测试',
+      stat_4:'CI 自动化内核断言验证',
+      about_label:'关于我',
+      about_big:'我从 12 岁开始写代码，比起单纯开发应用，我更渴望弄懂应用<em>底层</em>究竟发生了什么。',
+      about_p1:'这份好奇心引领我不断深入技术栈底层，并带着更严谨的工程思维回到上层：从<strong>后端架构</strong>与<strong>分布式存储</strong>，到<strong>操作系统</strong>，再到用量化实验产出证据的<strong>实证性能研究</strong>。',
+      about_p2:'自 <strong>2026 年 7 月</strong>起，我在 <strong>Wadhwa Consultancy</strong> 担任<strong>软件开发实习生</strong>，交付了 22+ 个 NestJS/PostgreSQL REST 接口，消除了 N+1 查询瓶颈，通过悲观行锁保障并发安全，并为服务 5,000+ 用户的三款生产级 Flutter 应用设计了离线优先 SQLite 缓存与 Kotlin/Swift 原生桥接层。',
+      about_p3:'我曾担任 GirlScript Summer of Code 开源导师及 GeekRoom 技术活动负责人。在算法竞赛方面，我是 <strong>CodeChef 4-Star</strong>（Div 2，最高分 <strong>1971</strong>，全球第 1310 名，印度第 1084 名），并在 LeetCode 上完成了 <strong>404 道题</strong>。',
+      fact_k1:'求职意向',fact_v1:'2027 软件工程实习<small>后端、分布式系统与基础设施</small>',
+      fact_k2:'工作经历',fact_v2:'软件开发实习生<small>Wadhwa Consultancy · 2026年7月–至今</small>',
+      fact_k3:'教育背景',fact_v3:'计算机应用学士 (AI &amp; ML), CCSU<small>GPA 8.2/10 · 2027年7月毕业</small>',
+      fact_k4:'所在地',fact_v4:'印度德里<small>接受德里 NCR、班加罗尔、海得拉巴、浦那或远程</small>',
+      work_label:'精选项目',
+      work_title:'从<em>第一性原理</em>构建系统。',
+      work_lead:'三个核心系统工程项目，均经过充分测试与基准量化。每一项数据均可直接从代码仓库复现。',
+      view_github:'查看 GitHub',view_zenodo:'Zenodo 论文',
+      p1_kind:'异步 Redis 兼容服务器与实证研究 · Rust / Tokio',
+      p1_desc:'约 3,500 行 Rust (Tokio) 异步 Redis 兼容服务器，支持 RESP2 协议解析、可插拔互斥锁/分片键值存储、AOF 崩溃恢复、Pub/Sub 及 8 种可替换遥测采集器。作为 Zenodo 实证研究的核心产物，它在 14 台 Azure 虚拟机上量化了高基数监控指标开销与锁竞争的影响，且 RESP 解析器通过了 2,930 万次以上的模糊测试加固。',
+      p1_m1:'随机交叉基准测试次数',p1_m2:'专用 Azure 虚拟机',p1_m3:'解析器模糊测试执行次数',p1_m4:'高基数开销对比分片锁收益',
+      p2_kind:'持久化 Raft 副本键值数据库 · C# / .NET 9',
+      p2_desc:'基于 C#/.NET 9 构建的 Redis RESP 兼容分布式键值数据库，内置 Bitcask 追加写日志与 LSM-Tree（含 WAL、Memtable、分层 SSTable、布隆过滤器与 MVCC 快照）双可替换存储引擎。副本引擎实现了 Raft 领导选举、日志复制、快照、联合共识成员变更及组提交批量落盘，并在最高 40% 丢包率的模拟网络分区下完成验证。',
+      p2_m1:'3 平台 CI 自动化测试',p2_m2:'每秒 GET 操作吞吐量',p2_m3:'组提交批量写入吞吐提升',p2_m4:'高丢包网络分区容错验证',
+      p3_kind:'x86 操作系统内核与引导程序 · C11, x86 汇编, RISC-V 64',
+      p3_desc:'使用 C11 与汇编从零编写的 x86 操作系统内核及引导加载程序，支持从 BIOS 实模式启动至抢占式调度的 Ring-3 用户态进程，涵盖 PAE 分页、隔离地址空间、写时复制 fork/exec、FAT16/VFS、四核 SMP 及 e1000 TCP/IP 协议栈。通过硬件级 NX/W^X、SMEP、SMAP 与保护页加固内核边界，并将核心子系统移植至 RISC-V 64。',
+      p3_m1:'C 与 x86 汇编代码行数',p3_m2:'主机、内核与 QEMU CI 断言数',p3_m3:'Ring 3 畸形系统调用模糊测试',p3_m4:'RISC-V 架构无关代码复用率',
+      res_label:'研究',
+      res_title:'可观测性的<em>真实</em>代价是什么？',
+      res_badge:'已发布于 Zenodo · DOI: 10.5281/zenodo.23295261',
+      res_p1:'一项针对高并发 Rust/Tokio 键值服务器中逐命令可观测性开销的实证系统研究。实验在 14 台专用 Azure 虚拟机上覆盖 3 种负载模式与 100–3,000 并发客户端，共执行 29,520 次随机交叉基准测试（RMIT），并采用运行聚类置信区间剔除云环境波动噪声。',
+      res_p2:'核心对比结果表明，高基数指标标签会导致吞吐量下降 <strong>0.87 个百分点</strong>，而将全局互斥锁替换为 64 路分片 Map 仅提升 <strong>0.52 个百分点</strong>。所有图表与统计检验均可基于 Zenodo 归档产物与 GitHub 仓库完整复现。',
+      res_cta_read:'在 Zenodo 阅读',res_cta_code:'查看代码 ↗',
+      chart_title:'吞吐量影响 · 百分点 (pp)',
+      chart_l1:'高基数指标标签（性能损耗）',
+      chart_l2:'全局互斥锁 → 64 路分片 Map（性能收益）',
+      chart_note:'高基数标签带来的损耗是分片优化收益的 <b>1.66 倍</b>。',
+      exp_label:'经历',
+      exp_title:'工程交付、性能优化<em>与社区指导。</em>',
+      xp1_date:'2026年7月 — 至今',xp1_role:'软件开发实习生',xp1_org:'Wadhwa Consultancy · 印度德里',
+      xp1_intro:'负责多租户 NestJS/PostgreSQL 后端及跨平台 Flutter 应用研发，服务 Android 与 iOS 端 5,000+ 活跃用户。',
+      xp1_b1:'<strong>后端 API 与查询优化：</strong>在两个 NestJS/TypeScript 后端中开发 22+ REST 接口与 7 次 PostgreSQL 数据库迁移；通过批量聚合消除 N+1 库存查询瓶颈，并利用 Prisma 字段投影将保修 API 响应字段减少 55.6%（18→8），数据库读取列减少 66.7%（18→6）。',
+      xp1_b2:'<strong>容错架构与并发控制：</strong>设计高可用外部保修同步流水线（15 秒超时保护、原子化 Prisma.$transaction 写入及故障时自动降级至 PostgreSQL 缓存）；使用悲观行锁（SELECT FOR UPDATE）消除并发马厩分配竞态条件。',
+      xp1_b3:'<strong>认证安全与动态表单引擎：</strong>实现 CSPRNG 6 位 OTP 验证与 256 位密码重置流程（5 分钟 TTL、5 次失败锁定、Azure Communication Services 邮件下发）、带会话吊销的 4 级 RBAC 权限体系，以及基于 PostgreSQL JSONB 的动态表单引擎（12 种字段类型），消除多表联查。',
+      xp1_b4:'<strong>离线优先缓存与原生桥接：</strong>构建基于 SQLite 的 Stale-While-Revalidate 缓存引擎（1 小时 TTL、7 天启动全量同步门控、单批 4–5 并发限流），并开发 Android (Kotlin) / iOS (Swift) 原生桥接层，在 3 款 Flutter 生产应用（5,000+ 用户）上实现实时 IoT 遥测与 BLE/Wi-Fi 自动恢复。',
+      xp1_b5:'<strong>客户端延迟与资源瘦身：</strong>通过网络图片缓存与资源裁剪，将两款应用的内置二进制资源体积分别缩减 78.6%（14.02→3.00 MiB）和 71.6%（1.86 MB→529 KB）；消除客户端 N+1 目录请求，并以 30 分钟/24 小时 TTL 缓存降低外部天气与 AQI API 调用量。',
+      xp1_t1:'22+ REST 接口',xp1_t2:'响应体积缩减 55.6%',xp1_t3:'5,000+ 活跃用户',xp1_tech_lbl:'技术栈：',
+      xp2_date:'2025年7月 — 2026年2月',xp2_role:'开源项目导师',
+      xp2_b1:'在拥有 250+ Fork 的 AI 文档平台 DraftDeckAI 中评审贡献者 Pull Request，提供架构设计指导并推进开源协作流程。',
+      xp3_date:'2025',xp3_role:'技术活动负责人',
+      xp3_b1:'在德里 NCR 地区策划并组织实战型技术工作坊、编程交流与开发者社区活动。',
+      edu_title:'教育背景',
+      edu_body:'<strong>计算机应用学士 (BCA)，人工智能与机器学习方向</strong><br>Chaudhary Charan Singh University (CCSU) · 预计 2027 年 7 月毕业<br>GPA 8.2/10 · 寻求 2027 软件工程实习',
+      cert_title:'专业认证',
+      cert_body:'Google Cloud Gen AI Academy · HarvardX CS50W（Python 与 JS Web 开发）· Oracle OCI Generative AI Professional',
+      skills_label:'技能清单',skills_title:'我的<em>技术工具箱。</em>',
+      skills_lead:'按在生产环境与系统研究项目中的实际使用维度分类整理。',
+      sk_cat1:'编程语言',sk_cat2:'后端与数据库',sk_cat3:'系统与计算机基础',sk_cat4:'云服务、DevOps 与可观测性',sk_cat5:'移动端与原生开发',sk_cat6:'算法竞赛',
+      chip_ds:'分布式系统',chip_raft:'Raft 共识算法',chip_conc:'并发与锁控制',chip_os:'操作系统内核',chip_sd:'系统设计',chip_dsa:'数据结构与算法',chip_bench:'基准测试与性能剖析',chip_swr:'离线优先 (SWR)',
+      chip_cc1:'CodeChef 4-Star (Div 2)',chip_cc2:'最高分 1971',chip_cc3:'全球第 1310 名',chip_cc4:'印度第 1084 名',chip_lc:'LeetCode 404 题',
+      contact_label:'联系方式',contact_title:'一起打造<em>扎实可靠</em>的系统。',
+      contact_send:'发送邮件',contact_copy:'复制邮箱',
+      link_resume:'个人简历',link_pdf:'查看 PDF ↗',link_study:'可观测性研究 ↗',link_loc:'所在地',link_delhi:'印度德里',
+      looking_title:'当前求职方向',
+      look_1:'<strong>岗位：</strong>后端、分布式系统或基础设施方向的软件工程实习',
+      look_2:'<strong>时间：</strong>2027 年实习（冬季/春季 6 个月或 2027 暑期）',
+      look_3:'<strong>地点：</strong>德里 NCR、班加罗尔、海得拉巴、浦那或远程工作',
+      look_4:'<strong>背景：</strong>Wadhwa Consultancy 软件开发实习生；BCA（AI &amp; ML），GPA 8.2/10，2027 年 7 月毕业',
+      look_5:'<strong>核心技术栈：</strong>TypeScript, NestJS, PostgreSQL, Rust, C#, Docker, Flutter',
+      footer_tag:'深入理解下一层原理。',
+      toast_copied:'邮箱已复制'
+    }
+  };
+
+  var heroTitle=$('#heroTitle');
+  var langBtns=$$('.lang-btn');
+  function applyLang(lang,persist){
+    var d=I18N[lang]||I18N.en;
+    root.setAttribute('lang',d.langAttr);
+    document.title=d.pageTitle;
+    if(heroTitle){
+      heroTitle.setAttribute('aria-label',d.heroAria);
+      heroTitle.innerHTML=d.heroWords.map(function(w,i){
+        var inner=w.em?'<em>'+w.t+'</em>':w.t;
+        return '<span class="w" style="--i:'+i+'" aria-hidden="true"><span>'+inner+'</span></span>';
+      }).join(lang==='cn'?'':' ');
+    }
+    $$('[data-i18n]').forEach(function(el){
+      var k=el.getAttribute('data-i18n');
+      if(d[k]!==undefined)el.textContent=d[k];
+    });
+    $$('[data-i18n-html]').forEach(function(el){
+      var k=el.getAttribute('data-i18n-html');
+      if(d[k]!==undefined)el.innerHTML=d[k];
+    });
+    langBtns.forEach(function(b){
+      var act=b.getAttribute('data-lang')===lang;
+      b.classList.toggle('active',act);
+      b.setAttribute('aria-pressed',act?'true':'false');
+    });
+    if(persist){try{localStorage.setItem('lang',lang)}catch(e){}}
+  }
+  langBtns.forEach(function(b){
+    b.addEventListener('click',function(){applyLang(b.getAttribute('data-lang'),true)});
+  });
+  try{
+    var savedLang=localStorage.getItem('lang');
+    if(savedLang&&I18N[savedLang])applyLang(savedLang,false);
+  }catch(e){}
 
   $('#year').textContent=new Date().getFullYear();
 
