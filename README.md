@@ -52,39 +52,168 @@
 
 ### `02` // Visual Benchmarks & Architecture Graphs
 
-#### Production Optimization Impact (`Wadhwa Consultancy`)
+#### A. Production Optimization Impact — `Wadhwa Consultancy`
+
+<p>
+  <img src="https://img.shields.io/badge/Source-Production_Git_Audit-171512?style=flat-square&color=F26B3A&labelColor=171512" alt="Production Git Audit" />
+  <img src="https://img.shields.io/badge/Orange_Bar-Footprint_Eliminated_(%25)-F26B3A?style=flat-square&labelColor=171512" alt="Reduction Legend" />
+  <img src="https://img.shields.io/badge/Muted_Bar-Remaining_Footprint_(%25)-4A453E?style=flat-square&labelColor=171512" alt="Remaining Legend" />
+</p>
 
 ```mermaid
-xychart-beta
-    title "Measured Production Footprint & Query Reductions (%)"
-    x-axis ["Edge Assets", "Nuuk Assets", "DB Columns", "API Payload"]
-    y-axis "Reduction (%)" 0 --> 90
+---
+config:
+  xyChart:
+    width: 820
+    height: 310
+    showDataLabel: true
+  themeVariables:
+    xyChart:
+      backgroundColor: "#100F0D"
+      titleColor: "#F3EFE6"
+      xAxisLabelColor: "#D6D0C4"
+      xAxisTitleColor: "#A39D90"
+      xAxisTickColor: "#2A2722"
+      xAxisLineColor: "#2A2722"
+      yAxisLabelColor: "#A39D90"
+      yAxisTitleColor: "#D6D0C4"
+      yAxisTickColor: "#2A2722"
+      yAxisLineColor: "#2A2722"
+      plotColorPalette: "#F26B3A, #3A352E"
+---
+xychart-beta horizontal
+    title "Production Optimization Impact: Eliminated vs. Remaining Footprint (%)"
+    x-axis ["Edge App Bundle", "Nuuk App Assets", "DB Columns Read", "Warranty Payload"]
+    y-axis "Percentage of Original Baseline (%)" 0 --> 100
     bar [78.6, 71.6, 66.7, 55.6]
+    bar [21.4, 28.4, 33.3, 44.4]
 ```
 
-#### Empirical Research Finding — *"Cardinality Before Contention"* (`Zenodo DOI: 10.5281/zenodo.23295261`)
+<div align="center">
+
+| Target System | Before → After | Reduction | Engineering Technique |
+| :--- | :---: | :---: | :--- |
+| **Edge App Binary Assets** | `14.02 MiB` → `3.00 MiB` | **`-78.6%`** | Network-backed SQLite BLOB cache & PNG pruning |
+| **Nuuk App Image Assets** | `1.86 MB` → `529 KB` | **`-71.6%`** | Lossy/lossless asset compression across 15 PNGs |
+| **PostgreSQL Column Reads** | `18 cols` → `6 cols` | **`-66.7%`** | Explicit Prisma `select` projections & query narrowing |
+| **Warranty API Payload** | `18 fields` → `8 fields` | **`-55.6%`** | Response DTO trimming + bulk N+1 elimination |
+
+</div>
+
+<br/>
+
+#### B. Empirical Research Finding — *"Cardinality Before Contention"*
+
+<p>
+  <a href="https://zenodo.org/records/23295261"><img src="https://img.shields.io/badge/Zenodo-DOI_10.5281%2Fzenodo.23295261-F26B3A?style=flat-square&logo=zenodo&logoColor=F3EFE6&labelColor=171512" alt="Zenodo DOI" /></a>
+  <img src="https://img.shields.io/badge/Trials-29%2C520_Runs-171512?style=flat-square&color=F26B3A&labelColor=171512" alt="29,520 Runs" />
+  <img src="https://img.shields.io/badge/Cluster-14_Azure_VMs-171512?style=flat-square&color=F26B3A&labelColor=171512" alt="14 Azure VMs" />
+  <img src="https://img.shields.io/badge/Key_Ratio-1.66x_Cost_vs_Gain-F26B3A?style=flat-square&labelColor=171512" alt="1.66x Ratio" />
+</p>
 
 ```mermaid
-xychart-beta
-    title "Throughput Impact across 29,520 Azure VM Trials (1.66x Ratio)"
-    x-axis ["High-Cardinality Label (Cost)", "64-Way Sharded Map (Gain)"]
-    y-axis "Percentage Points (pp)" 0 --> 1.0
-    bar [0.87, 0.52]
+---
+config:
+  xyChart:
+    width: 820
+    height: 270
+    showDataLabel: true
+  themeVariables:
+    xyChart:
+      backgroundColor: "#100F0D"
+      titleColor: "#F3EFE6"
+      xAxisLabelColor: "#D6D0C4"
+      xAxisTitleColor: "#A39D90"
+      xAxisTickColor: "#2A2722"
+      xAxisLineColor: "#2A2722"
+      yAxisLabelColor: "#A39D90"
+      yAxisTitleColor: "#D6D0C4"
+      yAxisTickColor: "#2A2722"
+      yAxisLineColor: "#2A2722"
+      plotColorPalette: "#F26B3A, #D6D0C4"
+---
+xychart-beta horizontal
+    title "RustRedis Empirical Study: Throughput Effect Across 29,520 Azure VM Trials (pp)"
+    x-axis ["High-Cardinality Label (Cost)", "64-Way Sharded Map (Gain)", "Net Unrecovered Deficit"]
+    y-axis "Throughput Impact (Percentage Points)" 0 --> 1.0
+    bar [0.87, 0.52, 0.35]
+    line [0.87, 0.52, 0.35]
 ```
 
-#### Depth Across the Stack (Hardware → Production Cloud)
-
 ```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#100F0D"
+    primaryColor: "#171512"
+    primaryTextColor: "#F3EFE6"
+    primaryBorderColor: "#F26B3A"
+    lineColor: "#A39D90"
+    secondaryColor: "#1E1B17"
+    tertiaryColor: "#100F0D"
+---
 flowchart LR
-    A["Hardware & Kernel<br/><b>StratumOS</b><br/>C11 · x86 Asm · RISC-V 64<br/>1,243 CI Assertions"]
-    --> B["Storage & Consensus<br/><b>KestrelCache</b><br/>C# · .NET 9 · Raft<br/>LSM-Tree · Bitcask · 308 Tests"]
-    --> C["Async Runtime & Study<br/><b>RustRedis</b><br/>Rust · Tokio · 14 Azure VMs<br/>29,520 Trials · 29.3M+ Fuzz"]
-    --> D["Production Backend & Mobile<br/><b>Wadhwa Consultancy</b><br/>NestJS · PostgreSQL · Flutter<br/>22+ APIs · 5,000+ Users"]
+    subgraph EXP["EXPERIMENTAL HARNESS"]
+        direction TB
+        E1["<b>RustRedis Server</b><br/>~3.5K LOC · Tokio · 8 Collectors"]
+        E2["<b>14 Dedicated Azure VMs</b><br/>100–3,000 Clients · 3 Workloads"]
+        E1 --> E2
+    end
 
-    style A fill:#171512,stroke:#F26B3A,color:#F3EFE6
-    style B fill:#171512,stroke:#F26B3A,color:#F3EFE6
-    style C fill:#171512,stroke:#F26B3A,color:#F3EFE6
-    style D fill:#171512,stroke:#F26B3A,color:#F3EFE6
+    subgraph STAT["STATISTICAL RIGOR"]
+        direction TB
+        S1["<b>29,520 RMIT Trials</b><br/>Randomized Interleaved Runs"]
+        S2["<b>29.3M+ Fuzz Executions</b><br/>Hardened RESP2 Parser"]
+        S1 --> S2
+    end
+
+    subgraph RES["CORE FINDING (1.66x RATIO)"]
+        direction TB
+        R1["<b>-0.87 pp Throughput</b><br/>High-Cardinality Metric Label"]
+        R2["<b>+0.52 pp Throughput</b><br/>Global Mutex → 64-Way Shard"]
+        R3["<b>Verdict: Cardinality &gt; Contention</b><br/>Label overhead wipes out sharding gain"]
+        R1 --> R3
+        R2 --> R3
+    end
+
+    EXP ==> STAT ==> RES
+
+    classDef darkNode fill:#171512,stroke:#3A352E,stroke-width:1.5px,color:#F3EFE6
+    classDef accentNode fill:#261611,stroke:#F26B3A,stroke-width:2px,color:#F3EFE6
+    classDef subBox fill:#100F0D,stroke:#2A2722,stroke-width:1px,color:#A39D90
+
+    class E1,E2,S1,S2,R2 darkNode
+    class R1,R3 accentNode
+    class EXP,STAT,RES subBox
+```
+
+<br/>
+
+#### C. Full-Stack Systems Architecture — `Hardware → Production Cloud`
+
+```mermaid
+---
+config:
+  theme: base
+  themeVariables:
+    background: "#100F0D"
+    primaryColor: "#171512"
+    primaryTextColor: "#F3EFE6"
+    primaryBorderColor: "#F26B3A"
+    lineColor: "#F26B3A"
+---
+flowchart LR
+    L1["<b>01 · KERNEL &amp; HARDWARE</b><br/>StratumOS<br/>C11 · x86 Asm · RISC-V 64<br/>1,243 CI Assertions · 40K Fuzz"]
+    -->|"Syscalls &amp; Memory"| L2["<b>02 · STORAGE &amp; RAFT</b><br/>KestrelCache<br/>C# · .NET 9 · Bitcask &amp; LSM<br/>662K GET/s · 308 Tests"]
+    -->|"RESP2 &amp; Telemetry"| L3["<b>03 · ASYNC RUNTIME</b><br/>RustRedis<br/>Rust · Tokio · 14 Azure VMs<br/>29,520 Trials · Zenodo DOI"]
+    -->|"Production Scale"| L4["<b>04 · CLOUD &amp; MOBILE</b><br/>Wadhwa Consultancy<br/>NestJS · PostgreSQL · Flutter<br/>22+ APIs · 5,000+ Users"]
+
+    classDef layer fill:#171512,stroke:#3A352E,stroke-width:1.5px,color:#F3EFE6
+    classDef prod fill:#261611,stroke:#F26B3A,stroke-width:2px,color:#F3EFE6
+
+    class L1,L2,L3 layer
+    class L4 prod
 ```
 
 ---
