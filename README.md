@@ -18,7 +18,7 @@
   <a href="https://zenodo.org/records/23295261"><img src="https://img.shields.io/badge/Zenodo_Study-DOI_10.5281-100F0D?style=for-the-badge&logo=zenodo&logoColor=F26B3A" alt="Zenodo Research Study" /></a>
   <a href="mailto:sakshamkapoor810@gmail.com"><img src="https://img.shields.io/badge/Email-sakshamkapoor810-100F0D?style=for-the-badge&logo=gmail&logoColor=F26B3A" alt="Email" /></a>
   <a href="https://www.codechef.com/users/sakshamkapoor"><img src="https://img.shields.io/badge/CodeChef-4★_1971_(Global_1310)-100F0D?style=for-the-badge&logo=codechef&logoColor=F26B3A" alt="CodeChef 4-Star" /></a>
-  <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-404_Solved-100F0D?style=for-the-badge&logo=leetcode&logoColor=F26B3A" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/u/nVDiy5BM75/"><img src="https://img.shields.io/badge/LeetCode-404_Solved-100F0D?style=for-the-badge&logo=leetcode&logoColor=F26B3A" alt="LeetCode" /></a>
 </p>
 
 <p>
